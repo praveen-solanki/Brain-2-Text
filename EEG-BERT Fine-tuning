@@ -1,0 +1,127 @@
+import torch
+import torch.nn as nn
+from torch.utils.data import Dataset, DataLoader
+import numpy as np
+import pickle
+from transformers import BertTokenizer, BertModel, BertConfig
+from sklearn.metrics import accuracy_score
+import os
+
+# ========== Custom Dataset ==========
+class EEGTextDataset(Dataset):
+    def __init__(self, pkl_path, tokenizer, max_len=32):
+        with open(pkl_path, 'rb') as f:
+            self.data = pickle.load(f)
+
+        self.tokenizer = tokenizer
+        self.inputs = []
+        self.labels = []
+
+        for item in self.data:
+            eeg = item['eeg']  # (channels, timepoints)
+            eeg = eeg.T
+            word = item['word']
+            tokenized = tokenizer.tokenize(word)
+
+            if len(tokenized) == 0:
+                continue  # skip unknown words
+            token_id = tokenizer.convert_tokens_to_ids(tokenized[0])
+
+            self.inputs.append(torch.tensor(eeg, dtype=torch.float32))
+            self.labels.append(token_id)
+
+    def __len__(self):
+        return len(self.inputs)
+
+    def __getitem__(self, idx):
+        return {
+            'eeg': self.inputs[idx],     # (C, T)
+            'label': self.labels[idx]    # int
+        }
+
+# ========== EEG-BERT Model ==========
+class EEGBERT(nn.Module):
+    def __init__(self, cnn_out_dim=768, eeg_channels=105, timepoints=116, num_labels=30522):
+        super(EEGBERT, self).__init__()
+        self.cnn = nn.Sequential(
+            nn.Conv1d(eeg_channels, 128, kernel_size=3, padding=1),
+            nn.ReLU(),
+            nn.MaxPool1d(2),
+            nn.Conv1d(128, 256, kernel_size=3, padding=1),
+            nn.ReLU(),
+            nn.AdaptiveAvgPool1d(1),
+            nn.Flatten(),
+            nn.Linear(256, cnn_out_dim),
+        )
+        
+        config = BertConfig(
+            hidden_size=cnn_out_dim,
+            vocab_size=num_labels,
+            num_hidden_layers=4,
+            num_attention_heads=4,
+            intermediate_size=1024,
+            max_position_embeddings=512,
+        )
+
+        self.bert = BertModel(config)
+        self.classifier = nn.Linear(config.hidden_size, num_labels)
+
+    def forward(self, eeg):
+        # eeg: (batch, channels, time)
+        features = self.cnn(eeg)              # (batch, hidden_size)
+        inputs_embeds = features.unsqueeze(1) # (batch, seq_len=1, hidden_size)
+        
+        outputs = self.bert(inputs_embeds=inputs_embeds)
+        cls_token = outputs.last_hidden_state[:, 0]  # (batch, hidden_size)
+        logits = self.classifier(cls_token)          # (batch, vocab_size)
+        return logits
+
+# ========== Training ==========
+def train_model(pkl_path, num_epochs=50, batch_size=16, learning_rate=2e-5):
+    tokenizer = BertTokenizer.from_pretrained('bert-base-uncased')
+    dataset = EEGTextDataset(pkl_path, tokenizer)
+    loader = DataLoader(dataset, batch_size=batch_size, shuffle=True)
+
+    model = EEGBERT()
+    device = torch.device("cuda" if torch.cuda.is_available() else "cpu")
+    model.to(device)
+
+    criterion = nn.CrossEntropyLoss()
+    optimizer = torch.optim.AdamW(model.parameters(), lr=learning_rate)
+
+    for epoch in range(num_epochs):
+        model.train()
+        total_loss = 0
+        all_preds = []
+        all_labels = []
+
+        for batch in loader:
+            eeg = batch['eeg'].to(device)        # (B, C, T)
+            #eeg = eeg.T
+            labels = batch['label'].to(device)   # (B)
+
+            optimizer.zero_grad()
+            outputs = model(eeg)                 # (B, vocab_size)
+            loss = criterion(outputs, labels)
+            loss.backward()
+            optimizer.step()
+
+            preds = torch.argmax(outputs, dim=1)
+            all_preds.extend(preds.cpu().numpy())
+            all_labels.extend(labels.cpu().numpy())
+            total_loss += loss.item()
+
+        acc = accuracy_score(all_labels, all_preds)
+        acc = acc*100
+        print(f"Epoch {epoch+1} | Loss: {total_loss:.4f} | Accuracy: {acc:.4f}")
+
+    # Save model
+    os.makedirs("checkpoints", exist_ok=True)
+    torch.save(model.state_dict(), "checkpoints/eeg_bert_finetuned_all.pth")
+    print("✅ Model saved to checkpoints/eeg_bert_finetuned.pth")
+
+# ========== Run ==========
+if __name__ == '__main__':
+    train_model(r'C:\Users\praveen solanki\Desktop\DL\eeg2text\Complete\resampled_med_samples_YAC.pkl')  # Replace with your actual file
+    #train_model(r'C:\Users\praveen solanki\Desktop\DL\eeg2text\Complete\short_file.pkl')  # Replace with your actual file
+    #train_model(r'C:\Users\praveen solanki\Desktop\DL\eeg2text\Complete\cnn_short.pkl')  # Replace with your actual file

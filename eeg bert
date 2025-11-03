@@ -1,0 +1,71 @@
+import torch
+import torch.nn as nn
+from torch.utils.data import Dataset, DataLoader
+from transformers import BertModel, BertConfig, Trainer, TrainingArguments
+import pickle
+import numpy as np
+
+# ===== Step 1: Load your EEG data =====
+with open(r'C:\Users\praveen solanki\Desktop\DL\eeg2text\Complete\cnn_embeddings.pkl', 'rb') as f:
+    data = pickle.load(f)
+
+# Suppose each item is {'embedding': np.array([seq_len, 768]), 'label': int}
+class EEGDataset(Dataset):
+    def __init__(self, data):
+        self.data = data
+
+    def __len__(self):
+        return len(self.data)
+
+    def __getitem__(self, idx):
+        x = torch.tensor(self.data[idx]['embedding'], dtype=torch.float32)
+        y = torch.tensor(self.data[idx]['label'], dtype=torch.long)
+        return x, y
+
+dataset = EEGDataset(data)
+train_loader = DataLoader(dataset, batch_size=8, shuffle=True)
+
+# ===== Step 2: EEG-BERT + Classification Head =====
+class EEGBERTClassifier(nn.Module):
+    def __init__(self, hidden_size=768, num_classes=3):
+        super(EEGBERTClassifier, self).__init__()
+        config = BertConfig(
+            hidden_size=hidden_size,
+            num_hidden_layers=4,
+            num_attention_heads=8,
+            intermediate_size=1024
+        )
+        self.encoder = BertModel(config)
+        self.classifier = nn.Linear(hidden_size, num_classes)
+
+    def forward(self, x):
+        # x shape: (batch_size, seq_len, hidden_dim)
+        attention_mask = torch.ones(x.shape[:2], dtype=torch.long).to(x.device)
+        out = self.encoder(inputs_embeds=x, attention_mask=attention_mask)
+        cls_output = out.last_hidden_state[:, 0, :]  # CLS token output
+        return self.classifier(cls_output)
+
+# ===== Step 3: Training =====
+device = torch.device("cuda" if torch.cuda.is_available() else "cpu")
+model = EEGBERTClassifier(num_classes=3).to(device)  # Change num_classes as needed
+optimizer = torch.optim.AdamW(model.parameters(), lr=1e-4)
+criterion = nn.CrossEntropyLoss()
+
+epochs = 10
+for epoch in range(epochs):
+    model.train()
+    total_loss = 0
+    for x, y in train_loader:
+        x, y = x.to(device), y.to(device)
+        logits = model(x)
+        loss = criterion(logits, y)
+
+        optimizer.zero_grad()
+        loss.backward()
+        optimizer.step()
+
+        total_loss += loss.item()
+    print(f"Epoch {epoch+1}/{epochs} - Loss: {total_loss:.4f}")
+
+# Save fine-tuned model
+torch.save(model.state_dict(), "eegbert_finetuned.pt")

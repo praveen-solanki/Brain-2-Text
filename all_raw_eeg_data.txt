@@ -1,0 +1,32 @@
+{
+    'word': 'apple',
+    'eeg': np.ndarray,
+    'file': 'resultsYAC_NR.mat',
+    'sentence_idx': 3,
+    'word_idx': 1
+}
+file structure
+
+
+📦 Total entries in file: 1000
+📐 Embedding shape: (768,)
+
+🧠 Entry 1
+Word         : apple
+File         : resultsYAC_NR.mat
+Sentence Idx : 3
+Word Idx     : 1
+Embedding[:5]: [ 0.015, -0.230, 0.081, ...] ...
+----------------------------------------
+...
+🧠 Entry 20
+...
+
+
+{
+    "user_id": "YAC",
+    "sentence": "The quick brown fox jumps over the lazy dog.",
+    "word_count": 9,
+    "preprocessed_eeg": np.array(...),        # Actual EEG data
+    "eeg_shape": (105, 108049)                # Shape of the EEG array
+}

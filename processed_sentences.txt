@@ -1,0 +1,2593 @@
+🆔 YAK_s1
+   📝 Sentence: Henry Ford, with his son Edsel, founded the Ford Foundation in 1936 as a local philanthropic organization with a broad charter to promote human welfare.
+   📉 Omission Rate: [[1.0]]
+   🧠 Word-Level Data:
+
+============================================================
+
+🆔 YAK_s2
+   📝 Sentence: After this initial success, Ford left Edison Illuminating and, with other investors, formed the Detroit Automobile Company.
+   📉 Omission Rate: [[1.0]]
+   🧠 Word-Level Data:
+
+============================================================
+
+🆔 YAK_s3
+   📝 Sentence: With his interest in race cars, he formed a second company, the Henry Ford Company.
+   📉 Omission Rate: [[0.9333333333333333]]
+   🧠 Word-Level Data:
+
+============================================================
+
+🆔 YAK_s4
+   📝 Sentence: During this period, he personally drove his Quadricycle to victory in a race against Alexander Winton, a well-known driver and the heavy favorite on October 10, 1901.
+   📉 Omission Rate: [[1.0]]
+   🧠 Word-Level Data:
+
+============================================================
+
+🆔 YAK_s5
+   📝 Sentence: Ford was forced out of the company by the investors, including Henry M. Leland in 1902, and the company was reorganized as Cadillac.
+   📉 Omission Rate: [[1.0]]
+   🧠 Word-Level Data:
+
+============================================================
+
+🆔 YAK_s6
+   📝 Sentence: In 1891, Ford became an engineer with the Edison Illuminating Company, and after his promotion to Chief Engineer in 1893, he had enough time and money to devote attention to his personal experiments on internal combustion engines.
+   📉 Omission Rate: [[1.0]]
+   🧠 Word-Level Data:
+
+============================================================
+
+🆔 YAK_s7
+   📝 Sentence: These experiments culminated in 1896 with the completion of his own self-propelled vehicle named the Quadricycle, which he test-drove on June 4 of that year.
+   📉 Omission Rate: [[1.0]]
+   🧠 Word-Level Data:
+
+============================================================
+
+🆔 YAK_s8
+   📝 Sentence: Ford was born on a prosperous farm in Springwells Township (now in the city of Dearborn, Michigan) owned by his parents, William Ford (1826-1905) and Mary Litogot (c1839-1876), immigrants from County Cork, Ireland.
+   📉 Omission Rate: [[1.0]]
+   🧠 Word-Level Data:
+
+============================================================
+
+🆔 YAK_s9
+   📝 Sentence: In the years between the wars, Henry Ford supported Adolf Hitler's Nazi regime.
+   📉 Omission Rate: [[0.9230769230769231]]
+   🧠 Word-Level Data:
+
+============================================================
+
+🆔 YAK_s10
+   📝 Sentence: There is also some evidence that Henry Ford gave Adolf Hitler direct financial backing when Hitler was first starting out in politics.
+   📉 Omission Rate: [[1.0]]
+   🧠 Word-Level Data:
+
+============================================================
+
+🆔 YAK_s11
+   📝 Sentence: This can in part be traced to statements from Kurt Ludecke, Germany's representative to the U.S. in the 1920s, and Winifred Wagner, daughter-in-law of Richard Wagner, who said they requested funds from Ford to aid the National Socialist movement in Germany.
+   📉 Omission Rate: [[1.0]]
+   🧠 Word-Level Data:
+
+============================================================
+
+🆔 YAK_s12
+   📝 Sentence: Although Ford is often credited with the idea, contemporary sources indicate that the concept and its development came from employees Clarence Avery, Peter E. Martin, Charles E. Sorensen, and C.H. Wills.
+   📉 Omission Rate: [[1.0]]
+   🧠 Word-Level Data:
+
+============================================================
+
+🆔 YAK_s13
+   📝 Sentence: Henry Ford advocated long-time associate Harry Bennett to take the spot.
+   📉 Omission Rate: [[1.0]]
+   🧠 Word-Level Data:
+
+============================================================
+
+🆔 YAK_s14
+   📝 Sentence: Edsel's widow Eleanor, who had inherited Edsel's voting stock, wanted her son Henry Ford II to take over the position.
+   📉 Omission Rate: [[1.0]]
+   🧠 Word-Level Data:
+
+============================================================
+
+🆔 YAK_s15
+   📝 Sentence: In 1879, he left home for the nearby city of Detroit to work as an apprentice machinist, first with James F. Flower & Bros., and later with the Detroit Dry Dock Co.
+   📉 Omission Rate: [[1.0]]
+   🧠 Word-Level Data:
+
+============================================================
+
+🆔 YAK_s16
+   📝 Sentence: Alexander Rae Baldwin III (born April 3, 1958, in Massapequa, Long Island, New York, USA) is an American actor who is the oldest and best known of the "Baldwin brothers", with brothers Daniel, Stephen and William.
+   📉 Omission Rate: [[1.0]]
+   🧠 Word-Level Data:
+
+============================================================
+
+🆔 YAK_s17
+   📝 Sentence: He is of three quarters Irish and one quarter French descent.
+   📉 Omission Rate: [[1.0]]
+   🧠 Word-Level Data:
+
+============================================================
+
+🆔 YAK_s18
+   📝 Sentence: Baldwin has appeared in movies such as The Cooler, The Hunt for Red October, Beetlejuice, Ghosts of Mississippi, Talk Radio, Final Fantasy: The Spirits Within (voice), The Cat in the Hat, Pearl Harbor, Thomas and the Magic Railroad, Along Came Polly, The SpongeBob SquarePants Movie, and The Aviator.
+   📉 Omission Rate: [[1.0]]
+   🧠 Word-Level Data:
+
+============================================================
+
+🆔 YAK_s19
+   📝 Sentence: When Baldwin was young, he had a job as a busboy at famous New York City disco Studio 54.
+   📉 Omission Rate: [[0.9473684210526315]]
+   🧠 Word-Level Data:
+
+============================================================
+
+🆔 YAK_s20
+   📝 Sentence: He was married to actress Kim Basinger from 1993 to 2002.
+   📉 Omission Rate: [[1.0]]
+   🧠 Word-Level Data:
+
+============================================================
+
+🆔 YAK_s21
+   📝 Sentence: Baldwin, a liberal Democrat, has always had an active interest in politics and is frequently rumored to be a candidate for public office.
+   📉 Omission Rate: [[1.0]]
+   🧠 Word-Level Data:
+
+============================================================
+
+🆔 YAK_s22
+   📝 Sentence: In particular, Baldwin is one of the most frequent hosts of Saturday Night Live, leading the show eleven times and also making cameo appearances regularly.
+   📉 Omission Rate: [[1.0]]
+   🧠 Word-Level Data:
+
+============================================================
+
+🆔 YAK_s23
+   📝 Sentence: He played William Barrett Travis in a movie about the Alamo called Thirteen Days of Glory.
+   📉 Omission Rate: [[1.0]]
+   🧠 Word-Level Data:
+
+============================================================
+
+🆔 YAK_s24
+   📝 Sentence: In 1998, he began narrating the American version of the children's series Thomas the Tank Engine and Friends.
+   📉 Omission Rate: [[1.0]]
+   🧠 Word-Level Data:
+
+============================================================
+
+🆔 YAK_s25
+   📝 Sentence: He is infamous for his 1994 appearance on Saturday Night Live as he potrays Mr. Armstrong, a scoutmaster who is a pedophile, he rips his shirt and puts his mouth around Adam Sandler's neck.
+   📉 Omission Rate: [[1.0]]
+   🧠 Word-Level Data:
+
+============================================================
+
+🆔 YAK_s26
+   📝 Sentence: Rosemary Clooney (May 23, 1928 - June 29, 2002) was an American popular singer and actress.
+   📉 Omission Rate: [[1.0]]
+   🧠 Word-Level Data:
+
+============================================================
+
+🆔 YAK_s27
+   📝 Sentence: In 1954 she, along with Bing Crosby, Danny Kaye, and Vera-Ellen, starred in the movie White Christmas.
+   📉 Omission Rate: [[0.9411764705882353]]
+   🧠 Word-Level Data:
+
+============================================================
+
+🆔 YAK_s28
+   📝 Sentence: Clooney's first recordings, in May of 1946 were for Columbia Records as a singer with the big band of Tony Pastor.
+   📉 Omission Rate: [[1.0]]
+   🧠 Word-Level Data:
+
+============================================================
+
+🆔 YAK_s29
+   📝 Sentence: Rosemary Clooney was married three times, twice to Jose Ferrer (from 1953 until 1961 and then again from 1964 to 1967) by whom she had five children, including actor Miguel Ferrer, born in 1955, and Gabriel Ferrer, born 1956, who married Debby Boone, and once to Dante DePaolo (whom she married in 1997).
+   📉 Omission Rate: [[0.9811320754716981]]
+   🧠 Word-Level Data:
+
+============================================================
+
+🆔 YAK_s30
+   📝 Sentence: Rosemary, Betty, and brother, Nick, as well as her nephew, George Clooney (Nick's son), all became entertainers.
+   📉 Omission Rate: [[1.0]]
+   🧠 Word-Level Data:
+
+============================================================
+
+🆔 YAK_s31
+   📝 Sentence: In 1945 the Clooney sisters won a spot on Cincinnati's radio station WLW as singers.
+   📉 Omission Rate: [[1.0]]
+   🧠 Word-Level Data:
+
+============================================================
+
+🆔 YAK_s32
+   📝 Sentence: She was born in Maysville, Kentucky, about 60 miles up the Ohio River from Cincinnati, Ohio to Andrew Joseph Clooney and Frances Marie Guilfoyle, both of whom were of Irish descent (Rosemary's paternal great-grandparents, Nicholas Clooney and Bridget Byron, were born in Ireland), although Clooney's paternal grandmother, Crescentia Koch, was German.
+   📉 Omission Rate: [[1.0]]
+   🧠 Word-Level Data:
+
+============================================================
+
+🆔 YAK_s33
+   📝 Sentence: In 1958, Clooney left Columbia, doing a number of recordings for MGM Records and then some for Coral Records.
+   📉 Omission Rate: [[1.0]]
+   🧠 Word-Level Data:
+
+============================================================
+
+🆔 YAK_s34
+   📝 Sentence: Finally, toward the end of 1958, she signed with RCA Victor Records, where she stayed until 1963 except for doing some recordings in 1960 for Reprise Records.
+   📉 Omission Rate: [[1.0]]
+   🧠 Word-Level Data:
+
+============================================================
+
+🆔 YAK_s35
+   📝 Sentence: In 1964 she went to Reprise again, shifting the next year to Dot Records.
+   📉 Omission Rate: [[1.0]]
+   🧠 Word-Level Data:
+
+============================================================
+
+🆔 YAK_s36
+   📝 Sentence: In 1966 she went to United Artists Records.
+   📉 Omission Rate: [[1.0]]
+   🧠 Word-Level Data:
+
+============================================================
+
+🆔 YAK_s37
+   📝 Sentence: In 1986 she sang a duet with Wild Man Fischer on "It's a Hard Business".
+   📉 Omission Rate: [[1.0]]
+   🧠 Word-Level Data:
+
+============================================================
+
+🆔 YAK_s38
+   📝 Sentence: Michael McManus (born February 5, 1959) is a syndicated columnist who wrote Ethics & Religion.
+   📉 Omission Rate: [[1.0]]
+   🧠 Word-Level Data:
+
+============================================================
+
+🆔 YAK_s39
+   📝 Sentence: On January 28, 2005 it was revealed that he accepted money from the George W. Bush administration to promote their marriage initiative program, which he did not disclose to his readers.
+   📉 Omission Rate: [[1.0]]
+   🧠 Word-Level Data:
+
+============================================================
+
+🆔 YAK_s40
+   📝 Sentence: Timothy Bush, Sr. (c. 1728 - c. 1815) - soldier.
+   📉 Omission Rate: [[1.0]]
+   🧠 Word-Level Data:
+
+============================================================
+
+🆔 YAK_s41
+   📝 Sentence: He is assumed to be the son of Richard Bush and Mary Fairbanks both of Dedham, Massachusetts.
+   📉 Omission Rate: [[1.0]]
+   🧠 Word-Level Data:
+
+============================================================
+
+🆔 YAK_s42
+   📝 Sentence: By training he was a blacksmith but when the American Revolution broke out militia Captain Bush led a company of soldiers for the Continental Army.
+   📉 Omission Rate: [[1.0]]
+   🧠 Word-Level Data:
+
+============================================================
+
+🆔 YAK_s43
+   📝 Sentence: The family moved around 1810 to Springport, in Cayuga County in the Rochester, New York area.
+   📉 Omission Rate: [[1.0]]
+   🧠 Word-Level Data:
+
+============================================================
+
+🆔 YAK_s44
+   📝 Sentence: He died in Springport, New York in 1815.
+   📉 Omission Rate: [[1.0]]
+   🧠 Word-Level Data:
+
+============================================================
+
+🆔 YAK_s45
+   📝 Sentence: Through his son Timothy Bush, Jr., who was also a blacksmith, descended two American Presidents -George H. W. Bush and George W. Bush.
+   📉 Omission Rate: [[1.0]]
+   🧠 Word-Level Data:
+
+============================================================
+
+🆔 YAK_s46
+   📝 Sentence: Bush was a soldier in the French and Indian Wars and a Captain in the American Revolution and is the great-great-great-great-great grandfather of president George W. Bush.
+   📉 Omission Rate: [[1.0]]
+   🧠 Word-Level Data:
+
+============================================================
+
+🆔 YAK_s47
+   📝 Sentence: They had five children after which they relocated to Norwich, Vermont where Bush was a Captain of a militia company.
+   📉 Omission Rate: [[1.0]]
+   🧠 Word-Level Data:
+
+============================================================
+
+🆔 YAK_s48
+   📝 Sentence: Anne Hutchinson (July 17, 1591 - August 20, 1643) was the unauthorized Puritan preacher of a dissident church discussion group, and pioneer in Rhode Island and the Bronx.
+   📉 Omission Rate: [[1.0]]
+   🧠 Word-Level Data:
+
+============================================================
+
+🆔 YAK_s49
+   📝 Sentence: Eventually, John Winthrop decided to take Hutchinson out of power before her influence became too strong among the community's men.
+   📉 Omission Rate: [[1.0]]
+   🧠 Word-Level Data:
+
+============================================================
+
+🆔 YAK_s50
+   📝 Sentence: After a two-day trial she was banished as a heretic in 1638 and led 60 followers to settle Aquidneck Island in what later became Rhode Island.
+   📉 Omission Rate: [[1.0]]
+   🧠 Word-Level Data:
+
+============================================================
+
+🆔 YAK_s51
+   📝 Sentence: After many football insiders criticized Manning for being 0-3 in the playoffs, he won his first NFL playoff game against the Denver Broncos on January 4, 2004.
+   📉 Omission Rate: [[nan]]
+   🧠 Word-Level Data:
+     • Word 1:
+        ➤ FFD: None
+        ➤ ALPHA_EEG: None
+
+============================================================
+
+🆔 YAK_s52
+   📝 Sentence: Manning's Passer Rating in the Colts' playoff games against the Broncos and Kansas City Chiefs was a perfect 158.3.
+   📉 Omission Rate: [[nan]]
+   🧠 Word-Level Data:
+     • Word 1:
+        ➤ FFD: None
+        ➤ ALPHA_EEG: None
+
+============================================================
+
+🆔 YAK_s53
+   📝 Sentence: He coached at Winston-Salem State University from 1946 to 1993, compiling a 828-447 record.
+   📉 Omission Rate: [[nan]]
+   🧠 Word-Level Data:
+     • Word 1:
+        ➤ FFD: None
+        ➤ ALPHA_EEG: None
+
+============================================================
+
+🆔 YAK_s54
+   📝 Sentence: He shared the honor with Tennessee Titans quarterback Steve McNair.
+   📉 Omission Rate: [[nan]]
+   🧠 Word-Level Data:
+     • Word 1:
+        ➤ FFD: None
+        ➤ ALPHA_EEG: None
+
+============================================================
+
+🆔 YAK_s55
+   📝 Sentence: However, he posted the third lowest passer rating of his career - 35.5 - in the AFC title game against the New England Patriots, throwing four interceptions in a 24-14 loss.
+   📉 Omission Rate: [[nan]]
+   🧠 Word-Level Data:
+     • Word 1:
+        ➤ FFD: None
+        ➤ ALPHA_EEG: None
+
+============================================================
+
+🆔 YAK_s56
+   📝 Sentence: He put up even more impressive numbers in his last season (3,819 yards, 36 touchdowns) and finished second in Heisman Trophy voting to The University of Michigan's Charles Woodson, although he was unable to beat arch rival University of Florida for the fourth consecutive time.
+   📉 Omission Rate: [[nan]]
+   🧠 Word-Level Data:
+     • Word 1:
+        ➤ FFD: None
+        ➤ ALPHA_EEG: None
+
+============================================================
+
+🆔 YAK_s57
+   📝 Sentence: His mother Jacqueline Kennedy was married to Greek shipping tycoon Aristotle Onassis from 1968 until Onassis's death in 1975, when John was 14 years old.
+   📉 Omission Rate: [[nan]]
+   🧠 Word-Level Data:
+     • Word 1:
+        ➤ FFD: None
+        ➤ ALPHA_EEG: None
+
+============================================================
+
+🆔 YAK_s58
+   📝 Sentence: By most accounts, Aristotle Onassis did not play a particularly significant role in young John's life.
+   📉 Omission Rate: [[nan]]
+   🧠 Word-Level Data:
+     • Word 1:
+        ➤ FFD: None
+        ➤ ALPHA_EEG: None
+
+============================================================
+
+🆔 YAK_s59
+   📝 Sentence: He graduated in 1983 with a bachelor's degree in history.
+   📉 Omission Rate: [[nan]]
+   🧠 Word-Level Data:
+     • Word 1:
+        ➤ FFD: None
+        ➤ ALPHA_EEG: None
+
+============================================================
+
+🆔 YAK_s60
+   📝 Sentence: Taylor was born with dual British and American citizenship.
+   📉 Omission Rate: [[nan]]
+   🧠 Word-Level Data:
+     • Word 1:
+        ➤ FFD: None
+        ➤ ALPHA_EEG: None
+
+============================================================
+
+🆔 YAK_s61
+   📝 Sentence: Christian VII (January 29, 1749–March 13, 1808), King of Denmark and Norway, Duke of Schleswig and Holstein.
+   📉 Omission Rate: [[nan]]
+   🧠 Word-Level Data:
+     • Word 1:
+        ➤ FFD: None
+        ➤ ALPHA_EEG: None
+
+============================================================
+
+🆔 YAK_s62
+   📝 Sentence: He was the son of Frederick V, King of Denmark, and his first consort Louisa, daughter of George II of Great Britain.
+   📉 Omission Rate: [[nan]]
+   🧠 Word-Level Data:
+     • Word 1:
+        ➤ FFD: None
+        ➤ ALPHA_EEG: None
+
+============================================================
+
+🆔 YAK_s63
+   📝 Sentence: He ultimately sank into a condition of mental stupor.
+   📉 Omission Rate: [[nan]]
+   🧠 Word-Level Data:
+     • Word 1:
+        ➤ FFD: None
+        ➤ ALPHA_EEG: None
+
+============================================================
+
+🆔 YAK_s64
+   📝 Sentence: Patti was born Adela Juana Maria Patti to Italian parents in Madrid, Spain.
+   📉 Omission Rate: [[nan]]
+   🧠 Word-Level Data:
+     • Word 1:
+        ➤ FFD: None
+        ➤ ALPHA_EEG: None
+
+============================================================
+
+🆔 YAK_s65
+   📝 Sentence: Symptoms during this time included paranoia, self-mutilation and hallucinations.
+   📉 Omission Rate: [[nan]]
+   🧠 Word-Level Data:
+     • Word 1:
+        ➤ FFD: None
+        ➤ ALPHA_EEG: None
+
+============================================================
+
+🆔 YAK_s66
+   📝 Sentence: He became submissive to upstart Johann Friedrich Struensee, who rose steadily in power in the late 1760s.
+   📉 Omission Rate: [[nan]]
+   🧠 Word-Level Data:
+     • Word 1:
+        ➤ FFD: None
+        ➤ ALPHA_EEG: None
+
+============================================================
+
+🆔 YAK_s67
+   📝 Sentence: The neglected and lonely Caroline Mathilde drifted into an affair with Struensee.
+   📉 Omission Rate: [[nan]]
+   🧠 Word-Level Data:
+     • Word 1:
+        ➤ FFD: None
+        ➤ ALPHA_EEG: None
+
+============================================================
+
+🆔 YAK_s68
+   📝 Sentence: However, it is widely believed that Louise was the daughter of Struensee - portrait comparisons have supported this.
+   📉 Omission Rate: [[nan]]
+   🧠 Word-Level Data:
+     • Word 1:
+        ➤ FFD: None
+        ➤ ALPHA_EEG: None
+
+============================================================
+
+🆔 YAK_s69
+   📝 Sentence: Struensee was arrested and executed in that same year.
+   📉 Omission Rate: [[nan]]
+   🧠 Word-Level Data:
+     • Word 1:
+        ➤ FFD: None
+        ➤ ALPHA_EEG: None
+
+============================================================
+
+🆔 YAK_s70
+   📝 Sentence: Christian signed Struensee's arrest warrant with indifference, and under pressure from his paternal grandmother, Sophie Magdalene of Brandenburg-Kulmbach, who had led the movement to have the marriage dissolved.
+   📉 Omission Rate: [[nan]]
+   🧠 Word-Level Data:
+     • Word 1:
+        ➤ FFD: None
+        ➤ ALPHA_EEG: None
+
+============================================================
+
+🆔 YAK_s71
+   📝 Sentence: Caroline Mathilde, retaining her title but not her children, eventually left Denmark in exile and passed her remaining days in neighbouring Celle.
+   📉 Omission Rate: [[nan]]
+   🧠 Word-Level Data:
+     • Word 1:
+        ➤ FFD: None
+        ➤ ALPHA_EEG: None
+
+============================================================
+
+🆔 YAK_s72
+   📝 Sentence: She died of cancer there on May 11, 1775.
+   📉 Omission Rate: [[nan]]
+   🧠 Word-Level Data:
+     • Word 1:
+        ➤ FFD: None
+        ➤ ALPHA_EEG: None
+
+============================================================
+
+🆔 YAK_s73
+   📝 Sentence: Franklin James Schaffner (May 30, 1920 – July 2, 1989) was an American film director.
+   📉 Omission Rate: [[nan]]
+   🧠 Word-Level Data:
+     • Word 1:
+        ➤ FFD: None
+        ➤ ALPHA_EEG: None
+
+============================================================
+
+🆔 YAK_s74
+   📝 Sentence: Talia Shire (born April 25, 1946) is an American actress of Italian descent.
+   📉 Omission Rate: [[nan]]
+   🧠 Word-Level Data:
+     • Word 1:
+        ➤ FFD: None
+        ➤ ALPHA_EEG: None
+
+============================================================
+
+🆔 YAK_s75
+   📝 Sentence: He appeared in 1953's Miss Sadie Thompson opposite Rita Hayworth, in 1954's The Caine Mutiny and the MGM musical Deep in My Heart.
+   📉 Omission Rate: [[nan]]
+   🧠 Word-Level Data:
+     • Word 1:
+        ➤ FFD: None
+        ➤ ALPHA_EEG: None
+
+============================================================
+
+🆔 YAK_s76
+   📝 Sentence: In 1955 Ferrer directed himself in The Shrike.
+   📉 Omission Rate: [[nan]]
+   🧠 Word-Level Data:
+     • Word 1:
+        ➤ FFD: None
+        ➤ ALPHA_EEG: None
+
+============================================================
+
+🆔 YAK_s77
+   📝 Sentence: The Cockleshell Heroes followed a year later, along with The Great Man.
+   📉 Omission Rate: [[nan]]
+   🧠 Word-Level Data:
+     • Word 1:
+        ➤ FFD: None
+        ➤ ALPHA_EEG: None
+
+============================================================
+
+🆔 YAK_s78
+   📝 Sentence: In 1958 Ferrer appeared in I Accuse!
+   📉 Omission Rate: [[nan]]
+   🧠 Word-Level Data:
+     • Word 1:
+        ➤ FFD: None
+        ➤ ALPHA_EEG: None
+
+============================================================
+
+🆔 YAK_s79
+   📝 Sentence: Ferrer also directed, but did not appear in, Return to Peyton Place in 1961 and also the re-make of State Fair in 1962.
+   📉 Omission Rate: [[nan]]
+   🧠 Word-Level Data:
+     • Word 1:
+        ➤ FFD: None
+        ➤ ALPHA_EEG: None
+
+============================================================
+
+🆔 YAK_s80
+   📝 Sentence: Clooney was Ferrer's third wife.
+   📉 Omission Rate: [[nan]]
+   🧠 Word-Level Data:
+     • Word 1:
+        ➤ FFD: None
+        ➤ ALPHA_EEG: None
+
+============================================================
+
+🆔 YAK_s81
+   📝 Sentence: The two were married in 1953, divorced in 1961, and remarried in 1964, only to be divorced again in 1967.
+   📉 Omission Rate: [[nan]]
+   🧠 Word-Level Data:
+     • Word 1:
+        ➤ FFD: None
+        ➤ ALPHA_EEG: None
+
+============================================================
+
+🆔 YAK_s82
+   📝 Sentence: In 1950 Ferrer won an Academy Award for his portrayal of Cyrano de Bergerac in the 1950 film of that name.
+   📉 Omission Rate: [[nan]]
+   🧠 Word-Level Data:
+     • Word 1:
+        ➤ FFD: None
+        ➤ ALPHA_EEG: None
+
+============================================================
+
+🆔 YAK_s83
+   📝 Sentence: He played Cyrano yet again in the French movie, Cyrano et D'Artagnan.
+   📉 Omission Rate: [[nan]]
+   🧠 Word-Level Data:
+     • Word 1:
+        ➤ FFD: None
+        ➤ ALPHA_EEG: None
+
+============================================================
+
+🆔 YAK_s84
+   📝 Sentence: Ferrer also had a recurring role as Julia Duffy's insanely wealthy Waspy father on the popular Newhart television sitcom in the U.S. in the 1980s.
+   📉 Omission Rate: [[nan]]
+   🧠 Word-Level Data:
+     • Word 1:
+        ➤ FFD: None
+        ➤ ALPHA_EEG: None
+
+============================================================
+
+🆔 YAK_s85
+   📝 Sentence: He also had a memorable recurring role as elegant and flamboyant attorney Reuben Marino on the soap opera Another World in the early 1980s.
+   📉 Omission Rate: [[nan]]
+   🧠 Word-Level Data:
+     • Word 1:
+        ➤ FFD: None
+        ➤ ALPHA_EEG: None
+
+============================================================
+
+🆔 YAK_s86
+   📝 Sentence: His nephew is the actor Jack Davenport.
+   📉 Omission Rate: [[nan]]
+   🧠 Word-Level Data:
+     • Word 1:
+        ➤ FFD: None
+        ➤ ALPHA_EEG: None
+
+============================================================
+
+🆔 YAK_s87
+   📝 Sentence: He flew a P-38 Lightning in the North African campaign of November 1942.
+   📉 Omission Rate: [[nan]]
+   🧠 Word-Level Data:
+     • Word 1:
+        ➤ FFD: None
+        ➤ ALPHA_EEG: None
+
+============================================================
+
+🆔 YAK_s88
+   📝 Sentence: In his later years he became known as the last Australian politician to advocate, and use, capital punishment.
+   📉 Omission Rate: [[nan]]
+   🧠 Word-Level Data:
+     • Word 1:
+        ➤ FFD: None
+        ➤ ALPHA_EEG: None
+
+============================================================
+
+🆔 YAK_s89
+   📝 Sentence: He was educated at Skipton primary school and Ballarat Grammar: he was the last Victorian Premier not to have a university education.
+   📉 Omission Rate: [[nan]]
+   🧠 Word-Level Data:
+     • Word 1:
+        ➤ FFD: None
+        ➤ ALPHA_EEG: None
+
+============================================================
+
+🆔 YAK_s90
+   📝 Sentence: On 2005-04-12, Bob Dole released his biography One Soldier's Story: A Memoir (ISBN 0060763418), which talks of his World War II experiences and his battle to survive his war injuries.
+   📉 Omission Rate: [[nan]]
+   🧠 Word-Level Data:
+     • Word 1:
+        ➤ FFD: None
+        ➤ ALPHA_EEG: None
+
+============================================================
+
+🆔 YAK_s91
+   📝 Sentence: Dole took many odd-jobs around Russell as a boy, and would later work as a soda jerk in the local drug store.
+   📉 Omission Rate: [[nan]]
+   🧠 Word-Level Data:
+     • Word 1:
+        ➤ FFD: None
+        ➤ ALPHA_EEG: None
+
+============================================================
+
+🆔 YAK_s92
+   📝 Sentence: He also ran unsuccessfully for the Republican Presidential nomination in 1980 and made a more serious bid for the Republican presidential nomination in 1988, losing to then-Vice President George H.W. Bush.
+   📉 Omission Rate: [[nan]]
+   🧠 Word-Level Data:
+     • Word 1:
+        ➤ FFD: None
+        ➤ ALPHA_EEG: None
+
+============================================================
+
+🆔 YAK_s93
+   📝 Sentence: The contest between the two was bitter, although they differed little on issues.
+   📉 Omission Rate: [[nan]]
+   🧠 Word-Level Data:
+     • Word 1:
+        ➤ FFD: None
+        ➤ ALPHA_EEG: None
+
+============================================================
+
+🆔 YAK_s94
+   📝 Sentence: At one point when a newscaster was conducting a conversation with both of them he asked Dole if he had anything to say to Bush.
+   📉 Omission Rate: [[nan]]
+   🧠 Word-Level Data:
+     • Word 1:
+        ➤ FFD: None
+        ➤ ALPHA_EEG: None
+
+============================================================
+
+🆔 YAK_s95
+   📝 Sentence: While in the Senate he also served as chairman of the Republican National Committee from 1971 until 1973.
+   📉 Omission Rate: [[nan]]
+   🧠 Word-Level Data:
+     • Word 1:
+        ➤ FFD: None
+        ➤ ALPHA_EEG: None
+
+============================================================
+
+🆔 YAK_s96
+   📝 Sentence: Dole studied Law at KU, but his studies were interrupted by the start of World War II.
+   📉 Omission Rate: [[nan]]
+   🧠 Word-Level Data:
+     • Word 1:
+        ➤ FFD: None
+        ➤ ALPHA_EEG: None
+
+============================================================
+
+🆔 YAK_s97
+   📝 Sentence: Webster English Young (December 3, 1932 – December 13, 2003) was an American jazz trumpeter and cornetist.
+   📉 Omission Rate: [[nan]]
+   🧠 Word-Level Data:
+     • Word 1:
+        ➤ FFD: None
+        ➤ ALPHA_EEG: None
+
+============================================================
+
+🆔 YAK_s98
+   📝 Sentence: He is of three quarters Irish and one quarter French descent.
+   📉 Omission Rate: [[nan]]
+   🧠 Word-Level Data:
+     • Word 1:
+        ➤ FFD: None
+        ➤ ALPHA_EEG: None
+
+============================================================
+
+🆔 YAK_s99
+   📝 Sentence: He was, for a short time, a commentator opposite Bill Clinton on CBS's 60 Minutes.
+   📉 Omission Rate: [[nan]]
+   🧠 Word-Level Data:
+     • Word 1:
+        ➤ FFD: None
+        ➤ ALPHA_EEG: None
+
+============================================================
+
+🆔 YAK_s100
+   📝 Sentence: He guest-starred as himself on NBC's Brooke Shields sitcom Suddenly Susan in January 1997 (shortly after losing the presidential election).
+   📉 Omission Rate: [[nan]]
+   🧠 Word-Level Data:
+     • Word 1:
+        ➤ FFD: None
+        ➤ ALPHA_EEG: None
+
+============================================================
+
+🆔 YAK_s101
+   📝 Sentence: As their desire for wealth grows, they discard spiritual and creative values.
+   📉 Omission Rate: [[0.5]]
+   🧠 Word-Level Data:
+
+============================================================
+
+🆔 YAK_s102
+   📝 Sentence: Their greed leads to distrust and dishonesty, and eventually the society crumbles.
+   📉 Omission Rate: [[0.3333333333333333]]
+   🧠 Word-Level Data:
+
+============================================================
+
+🆔 YAK_s103
+   📝 Sentence: In The Law of Civilisation and Decay (1895), Adams noted that as new population centers emerged in the west, centers of world trade shifted from Constantinople to Venice to Amsterdam to London.
+   📉 Omission Rate: [[0.40625]]
+   🧠 Word-Level Data:
+
+============================================================
+
+🆔 YAK_s104
+   📝 Sentence: He predicted in America's Economic Supremacy (1900) that New York would become the world trade center.
+   📉 Omission Rate: [[0.3125]]
+   🧠 Word-Level Data:
+
+============================================================
+
+🆔 YAK_s105
+   📝 Sentence: She died from multiple strokes and lung cancer on November 6, 2004 in Tarzana, California at the age of 70.
+   📉 Omission Rate: [[0.4]]
+   🧠 Word-Level Data:
+
+============================================================
+
+🆔 YAK_s106
+   📝 Sentence: During the 1940s, Coppola worked under Arturo Toscanini with the NBC Symphony Orchestra.
+   📉 Omission Rate: [[0.15384615384615385]]
+   🧠 Word-Level Data:
+
+============================================================
+
+🆔 YAK_s107
+   📝 Sentence: He was the younger brother of actors Lionel and Ethel Barrymore and the grandfather of Drew Barrymore.
+   📉 Omission Rate: [[0.35294117647058826]]
+   🧠 Word-Level Data:
+
+============================================================
+
+🆔 YAK_s108
+   📝 Sentence: They had two children, Dolores Ethel Mae Barrymore and John Drew Barrymore (father of Drew Barrymore).
+   📉 Omission Rate: [[0.3125]]
+   🧠 Word-Level Data:
+
+============================================================
+
+🆔 YAK_s109
+   📝 Sentence: When she became pregnant, Barrymore proposed marriage.
+   📉 Omission Rate: [[0.42857142857142855]]
+   🧠 Word-Level Data:
+
+============================================================
+
+🆔 YAK_s110
+   📝 Sentence: But White intervened, and arranged for the still-teenaged Evelyn to undergo an operation for appendicitis.
+   📉 Omission Rate: [[0.4666666666666667]]
+   🧠 Word-Level Data:
+
+============================================================
+
+🆔 YAK_s111
+   📝 Sentence: White was later murdered by Nesbit's vengeful husband, Pittsburgh millionaire Harry K. Thaw.
+   📉 Omission Rate: [[0.15384615384615385]]
+   🧠 Word-Level Data:
+
+============================================================
+
+🆔 YAK_s112
+   📝 Sentence: His dying words were 'Die? I should say not, dear fellow'.
+   📉 Omission Rate: [[0.36363636363636365]]
+   🧠 Word-Level Data:
+
+============================================================
+
+🆔 YAK_s113
+   📝 Sentence: In 1964 she went to Reprise again, shifting the next year to Dot Records.
+   📉 Omission Rate: [[0.21428571428571427]]
+   🧠 Word-Level Data:
+
+============================================================
+
+🆔 YAK_s114
+   📝 Sentence: No Barrymore would allow such a conventional thing to happen to him.
+   📉 Omission Rate: [[0.5]]
+   🧠 Word-Level Data:
+
+============================================================
+
+🆔 YAK_s115
+   📝 Sentence: According to Errol Flynn's memoirs, film director Raoul Walsh 'borrowed' Barrymore's body after the funeral, and left his corpse propped in a chair for a drunken Flynn to discover when he returned home from The Cock and Bull bar.
+   📉 Omission Rate: [[0.358974358974359]]
+   🧠 Word-Level Data:
+
+============================================================
+
+🆔 YAK_s116
+   📝 Sentence: Other accounts of this classic Hollywood tale substitute actor Peter Lorre in the place of Walsh.
+   📉 Omission Rate: [[0.5]]
+   🧠 Word-Level Data:
+
+============================================================
+
+🆔 YAK_s117
+   📝 Sentence: He is also notable in that he is the great great great grandfather of President George W. Bush through his son Reverend James Smith Bush.
+   📉 Omission Rate: [[0.36]]
+   🧠 Word-Level Data:
+
+============================================================
+
+🆔 YAK_s118
+   📝 Sentence: He left home during the War of 1812 amd married in Rochester on November 8, 1821, Harriet Smith the daughter of Dr. Sanford Smith and Priscilla Whipple Smith.
+   📉 Omission Rate: [[0.35714285714285715]]
+   🧠 Word-Level Data:
+
+============================================================
+
+🆔 YAK_s119
+   📝 Sentence: He and his wife had seven children.
+   📉 Omission Rate: [[0.7142857142857143]]
+   🧠 Word-Level Data:
+
+============================================================
+
+🆔 YAK_s120
+   📝 Sentence: With the aid of an aunt, the young Clampett designed the first Mickey Mouse dolls for Walt Disney.
+   📉 Omission Rate: [[0.3333333333333333]]
+   🧠 Word-Level Data:
+
+============================================================
+
+🆔 YAK_s121
+   📝 Sentence: She was a researcher and reporter at Thames Television [1980 to 1983].
+   📉 Omission Rate: [[0.25]]
+   🧠 Word-Level Data:
+
+============================================================
+
+🆔 YAK_s122
+   📝 Sentence: After two years of toiling in California he began passage home, by ship, to retrieve his family in New York.
+   📉 Omission Rate: [[0.55]]
+   🧠 Word-Level Data:
+
+============================================================
+
+🆔 YAK_s123
+   📝 Sentence: He died, however, aboard ship and was given a sea burial.
+   📉 Omission Rate: [[0.6363636363636364]]
+   🧠 Word-Level Data:
+
+============================================================
+
+🆔 YAK_s124
+   📝 Sentence: He was an African-American jazz trumpeter, bandleader, singer, and composer.
+   📉 Omission Rate: [[0.3]]
+   🧠 Word-Level Data:
+
+============================================================
+
+🆔 YAK_s125
+   📝 Sentence: In 1962, Clampett created an animated version of the show called Beany and Cecil, which ran on ABC for five years.
+   📉 Omission Rate: [[0.38095238095238093]]
+   🧠 Word-Level Data:
+
+============================================================
+
+🆔 YAK_s126
+   📝 Sentence: The business was dissolved in 1834 due to the difficulties in placing Long's locomotive designs into production.
+   📉 Omission Rate: [[0.23529411764705882]]
+   🧠 Word-Level Data:
+
+============================================================
+
+🆔 YAK_s127
+   📝 Sentence: In 1814, he was commissioned a lieutenant of engineers in the United States Army.
+   📉 Omission Rate: [[0.6428571428571429]]
+   🧠 Word-Level Data:
+
+============================================================
+
+🆔 YAK_s128
+   📝 Sentence: In March 1819 he married Martha Hodgkins of Philadelphia, Pennsylvania.
+   📉 Omission Rate: [[0.3]]
+   🧠 Word-Level Data:
+
+============================================================
+
+🆔 YAK_s129
+   📝 Sentence: The following month, as a brevet major in the U.S. Army, he was appointed to lead an expedition through the American West, in areas acquired in the Louisiana Purchase.
+   📉 Omission Rate: [[0.41379310344827586]]
+   🧠 Word-Level Data:
+
+============================================================
+
+🆔 YAK_s130
+   📝 Sentence: The specific purpose of the voyage was to the find the sources of the Platte, Arkansas, and Red rivers.
+   📉 Omission Rate: [[0.5263157894736842]]
+   🧠 Word-Level Data:
+
+============================================================
+
+🆔 YAK_s131
+   📝 Sentence: For a time in the summer of 1823, his expedition was joined by Italian explorer Giacomo Beltrami.
+   📉 Omission Rate: [[0.4117647058823529]]
+   🧠 Word-Level Data:
+
+============================================================
+
+🆔 YAK_s132
+   📝 Sentence: She is the well-meaning and patient wife of Homer.
+   📉 Omission Rate: [[0.2222222222222222]]
+   🧠 Word-Level Data:
+
+============================================================
+
+🆔 YAK_s133
+   📝 Sentence: Her most notable physical feature is her blue hair, styled into an improbably high beehive.
+   📉 Omission Rate: [[0.26666666666666666]]
+   🧠 Word-Level Data:
+
+============================================================
+
+🆔 YAK_s134
+   📝 Sentence: It was once mentioned, by Homer, that she actually dyes her hair blue, as she's been gray as a mule since seventeen.
+   📉 Omission Rate: [[0.45454545454545453]]
+   🧠 Word-Level Data:
+
+============================================================
+
+🆔 YAK_s135
+   📝 Sentence: With a few exceptions, Marge spends most of her time tending to housework, minding Maggie, being supportive of Lisa, and either disciplining Bart or defending him from Homer's rage.
+   📉 Omission Rate: [[0.3793103448275862]]
+   🧠 Word-Level Data:
+
+============================================================
+
+🆔 YAK_s136
+   📝 Sentence: She was named after Margaret Marge Groening, mother of Matt Groening, creator of The Simpsons.
+   📉 Omission Rate: [[0.26666666666666666]]
+   🧠 Word-Level Data:
+
+============================================================
+
+🆔 YAK_s137
+   📝 Sentence: Her father, a former flight attendant (air steward), is deceased, although when or how this occurred has not been explained.
+   📉 Omission Rate: [[0.45]]
+   🧠 Word-Level Data:
+
+============================================================
+
+🆔 YAK_s138
+   📝 Sentence: Her disapproving mother, Jacqueline, lives on but is rarely seen.
+   📉 Omission Rate: [[0.3]]
+   🧠 Word-Level Data:
+
+============================================================
+
+🆔 YAK_s139
+   📝 Sentence: All members of the Bouvier family (except, of course, Marge) smoke heavily and have gruff voices and sarcastic, snarky demeanours.
+   📉 Omission Rate: [[0.2]]
+   🧠 Word-Level Data:
+
+============================================================
+
+🆔 YAK_s140
+   📝 Sentence: None of the other Bouvier family members approves of Marge's marriage to Homer.
+   📉 Omission Rate: [[0.23076923076923078]]
+   🧠 Word-Level Data:
+
+============================================================
+
+🆔 YAK_s141
+   📝 Sentence: His behaviour is often oafish, clumsy, and insensitive, but he still remains lovable.
+   📉 Omission Rate: [[0.46153846153846156]]
+   🧠 Word-Level Data:
+
+============================================================
+
+🆔 YAK_s142
+   📝 Sentence: Over the years he has become one of the notable dads in television and the possible template for most bumbling albeit well-meaning fathers.
+   📉 Omission Rate: [[0.391304347826087]]
+   🧠 Word-Level Data:
+
+============================================================
+
+🆔 YAK_s143
+   📝 Sentence: He spends a great deal of his time at Moe's Tavern with his lifelong friends Barney, Carl, Lenny, and bartender Moe.
+   📉 Omission Rate: [[0.6190476190476191]]
+   🧠 Word-Level Data:
+
+============================================================
+
+🆔 YAK_s144
+   📝 Sentence: He has rage issues and has been physically and violently abusive, often towards his son, whom he has strangled and even struck on numerous occasions.
+   📉 Omission Rate: [[0.44]]
+   🧠 Word-Level Data:
+
+============================================================
+
+🆔 YAK_s145
+   📝 Sentence: Four months later, he was killed by a German sniper in World War II.
+   📉 Omission Rate: [[0.5]]
+   🧠 Word-Level Data:
+
+============================================================
+
+🆔 YAK_s146
+   📝 Sentence: He was also the father of 3 children, including actress Drew Barrymore.
+   📉 Omission Rate: [[0.5]]
+   🧠 Word-Level Data:
+
+============================================================
+
+🆔 YAK_s147
+   📝 Sentence: His parents divorced when John was around 6 years old in 1935, but he claimed (most likely fallaciously) to have met his father only once.
+   📉 Omission Rate: [[0.44]]
+   🧠 Word-Level Data:
+
+============================================================
+
+🆔 YAK_s148
+   📝 Sentence: John ran away at age 17 and signed a film contract, but he repeatedly abandoned leading roles and had no major film career.
+   📉 Omission Rate: [[0.43478260869565216]]
+   🧠 Word-Level Data:
+
+============================================================
+
+🆔 YAK_s149
+   📝 Sentence: He was cremated, and the ashes were interred in the Eden Memorial Park Cemetery in Mission Hills, Los Angeles, California.
+   📉 Omission Rate: [[0.45]]
+   🧠 Word-Level Data:
+
+============================================================
+
+🆔 YAK_s150
+   📝 Sentence: Aged 86 at death, Groucho was the longest-lived of all the Marx brothers, though younger brother Zeppo survived him by two years.
+   📉 Omission Rate: [[0.22727272727272727]]
+   🧠 Word-Level Data:
+
+============================================================
+
+🆔 YAK_s151
+   📝 Sentence: Groucho did a German accent.
+   📉 Omission Rate: [[0.6]]
+   🧠 Word-Level Data:
+
+============================================================
+
+🆔 YAK_s152
+   📝 Sentence: He was the best-known of modern Brazilian writers, with his work translated into some 30 languages and popularized in film, notably Dona Flor and her Two Husbands in 1978.
+   📉 Omission Rate: [[0.2413793103448276]]
+   🧠 Word-Level Data:
+
+============================================================
+
+🆔 YAK_s153
+   📝 Sentence: In this year, he released his first book, O País do Carnaval.
+   📉 Omission Rate: [[0.4166666666666667]]
+   🧠 Word-Level Data:
+
+============================================================
+
+🆔 YAK_s154
+   📝 Sentence: Marvin Pierce Bush (born October 22, 1956) is the youngest son of George H. W. Bush and Barbara Pierce, and brother of George W., John (Jeb), Neil and Dorothy.
+   📉 Omission Rate: [[0.3103448275862069]]
+   🧠 Word-Level Data:
+
+============================================================
+
+🆔 YAK_s155
+   📝 Sentence: He is named for his maternal grandfather.
+   📉 Omission Rate: [[0.42857142857142855]]
+   🧠 Word-Level Data:
+
+============================================================
+
+🆔 YAK_s156
+   📝 Sentence: He became a banker in Boston and was active in the local Democratic Party.
+   📉 Omission Rate: [[0.42857142857142855]]
+   🧠 Word-Level Data:
+
+============================================================
+
+🆔 YAK_s157
+   📝 Sentence: HCC is a publicly traded insurance company on the New York Stock Exchange.
+   📉 Omission Rate: [[0.46153846153846156]]
+   🧠 Word-Level Data:
+
+============================================================
+
+🆔 YAK_s158
+   📝 Sentence: During his seventh-grade school year, Coltrane experienced three deaths in his close-knit family; he lost his aunt, his grandfather, and his father.
+   📉 Omission Rate: [[0.45454545454545453]]
+   🧠 Word-Level Data:
+
+============================================================
+
+🆔 YAK_s159
+   📝 Sentence: Coltrane began playing music and practicing obsessively at about this time.
+   📉 Omission Rate: [[0.36363636363636365]]
+   🧠 Word-Level Data:
+
+============================================================
+
+🆔 YAK_s160
+   📝 Sentence: Though he was active before 1955, his prime years were between 1955 and 1967, during which time he reshaped modern jazz and influenced generations of other musicians.
+   📉 Omission Rate: [[0.25925925925925924]]
+   🧠 Word-Level Data:
+
+============================================================
+
+🆔 YAK_s161
+   📝 Sentence: He passed away from liver disease in his home in Dix Hills, New York.
+   📉 Omission Rate: [[0.5714285714285714]]
+   🧠 Word-Level Data:
+
+============================================================
+
+🆔 YAK_s162
+   📝 Sentence: Jon is known in the NBA because of the courage and determination he shows on defense and in the clutch time.
+   📉 Omission Rate: [[0.42857142857142855]]
+   🧠 Word-Level Data:
+
+============================================================
+
+🆔 YAK_s163
+   📝 Sentence: He is a sharp shooter from the three point range and also a very accurate free throw shooter.
+   📉 Omission Rate: [[0.5]]
+   🧠 Word-Level Data:
+
+============================================================
+
+🆔 YAK_s164
+   📝 Sentence: His nickname is Johnny B. Goode.
+   📉 Omission Rate: [[0.5]]
+   🧠 Word-Level Data:
+
+============================================================
+
+🆔 YAK_s165
+   📝 Sentence: Shortly afterwards he retired from the Army as a brevet major.
+   📉 Omission Rate: [[0.5454545454545454]]
+   🧠 Word-Level Data:
+
+============================================================
+
+🆔 YAK_s166
+   📝 Sentence: In 1874, at the age of 23, Gifford was a Lieutenant in the 2nd Battalion, 24th Foot (later the South Wales Borderers), British Army during the First Ashanti Expedition, when the following deed took place for which he was awarded the Victoria Cross:
+   📉 Omission Rate: [[0.3953488372093023]]
+   🧠 Word-Level Data:
+
+============================================================
+
+🆔 YAK_s167
+   📝 Sentence: James Arlington Wright (December 3, 1927 - March 25, 1980), was an American poet and writer.
+   📉 Omission Rate: [[0.375]]
+   🧠 Word-Level Data:
+
+============================================================
+
+🆔 YAK_s168
+   📝 Sentence: He graduated and practiced law in a small firm which folded, then moved on to the firm of Rosenman, Colin, Kaye, Petschek and Freund, which had CBS Records as a client.
+   📉 Omission Rate: [[0.41935483870967744]]
+   🧠 Word-Level Data:
+
+============================================================
+
+🆔 YAK_s169
+   📝 Sentence: In the 1970s, Arista also had an extensive jazz line, most notably its Freedom imprint, concentrating on contemporary, sometimes avant-garde, musicians and widely praised reissues from the legendary Savoy label.
+   📉 Omission Rate: [[0.36666666666666664]]
+   🧠 Word-Level Data:
+
+============================================================
+
+🆔 YAK_s170
+   📝 Sentence: She was seen as a useful conduit for contracting an alliance between Portugal and England, after the treaty of the Pyrenees in 1659 where Portugal was arguably abandoned by France.
+   📉 Omission Rate: [[0.43333333333333335]]
+   🧠 Word-Level Data:
+
+============================================================
+
+🆔 YAK_s171
+   📝 Sentence: Following the restoration of Portuguese independence from Spain, and her father's accession to the throne on December 1, 1640, Catherine was engaged to Charles II.
+   📉 Omission Rate: [[0.4]]
+   🧠 Word-Level Data:
+
+============================================================
+
+🆔 YAK_s172
+   📝 Sentence: Charles II married on May 3 or May 21, 1662, in Portsmouth, and her dowry brought Tangier and Bombay to British control.
+   📉 Omission Rate: [[0.2727272727272727]]
+   🧠 Word-Level Data:
+
+============================================================
+
+🆔 YAK_s173
+   📝 Sentence: She was not a particularly popular choice of queen, being a Roman Catholic, and her religion prevented her ever being crowned, since she could not take part in an Anglican service.
+   📉 Omission Rate: [[0.4838709677419355]]
+   🧠 Word-Level Data:
+
+============================================================
+
+🆔 YAK_s174
+   📝 Sentence: Despite Charles's reputation as a womaniser, Catherine never gave birth to a live heir, though she had several pregnancies, the last being in 1669.
+   📉 Omission Rate: [[0.3333333333333333]]
+   🧠 Word-Level Data:
+
+============================================================
+
+🆔 YAK_s175
+   📝 Sentence: Her position was a difficult one, as Charles continued to have children by his mistresses, but he insisted that she be treated with respect, and refused to divorce her.
+   📉 Omission Rate: [[0.5517241379310345]]
+   🧠 Word-Level Data:
+
+============================================================
+
+🆔 YAK_s176
+   📝 Sentence: Following his death, Catherine remained in England through the reign of James II of England and returned to Portugal during the joint reign of William III and Mary II.
+   📉 Omission Rate: [[0.41379310344827586]]
+   🧠 Word-Level Data:
+
+============================================================
+
+🆔 YAK_s177
+   📝 Sentence: She died in Lisbon in 1705.
+   📉 Omission Rate: [[0.5]]
+   🧠 Word-Level Data:
+
+============================================================
+
+🆔 YAK_s178
+   📝 Sentence: Laurance married Mary French in 1934.
+   📉 Omission Rate: [[0.0]]
+   🧠 Word-Level Data:
+
+============================================================
+
+🆔 YAK_s179
+   📝 Sentence: Erasmus Darwin (December 12, 1731 – April 18, 1802) trained as a physician and wrote extensively on medicine and botany, as well as poetry.
+   📉 Omission Rate: [[0.4583333333333333]]
+   🧠 Word-Level Data:
+
+============================================================
+
+🆔 YAK_s180
+   📝 Sentence: Catherine introduced, and made fashionable, the custom of drinking tea in England.
+   📉 Omission Rate: [[0.6666666666666666]]
+   🧠 Word-Level Data:
+
+============================================================
+
+🆔 YAK_s181
+   📝 Sentence: She was very popular and loved by the people, and the Queens borough of New York City was named after her.
+   📉 Omission Rate: [[0.23809523809523808]]
+   🧠 Word-Level Data:
+
+============================================================
+
+🆔 YAK_s182
+   📝 Sentence: They had four children: Frederick Dent Grant, Ulysses S. (Buck) Grant, Jr., Ellen (Nellie) Grant, and Jesse Root Grant.
+   📉 Omission Rate: [[0.2631578947368421]]
+   🧠 Word-Level Data:
+
+============================================================
+
+🆔 YAK_s183
+   📝 Sentence: Hamer erroneously nominated him as Ulysses Simpson Grant, and although Grant protested the change, it was difficult to resist the bureaucracy.
+   📉 Omission Rate: [[0.3333333333333333]]
+   🧠 Word-Level Data:
+
+============================================================
+
+🆔 YAK_s184
+   📝 Sentence: Upon graduation, Grant adopted the form of his new name with middle initial only, never acknowledging that the 'S' stood for Simpson.
+   📉 Omission Rate: [[0.36363636363636365]]
+   🧠 Word-Level Data:
+
+============================================================
+
+🆔 YAK_s185
+   📝 Sentence: He graduated from West Point in 1843, ranking 21st in a class of 39.
+   📉 Omission Rate: [[0.5]]
+   🧠 Word-Level Data:
+
+============================================================
+
+🆔 YAK_s186
+   📝 Sentence: At the academy, he established a reputation as a fearless and expert horseman.
+   📉 Omission Rate: [[0.46153846153846156]]
+   🧠 Word-Level Data:
+
+============================================================
+
+🆔 YAK_s187
+   📝 Sentence: Grant drank distilled liquor and, during the American Civil War, began smoking huge numbers of cigars (one story had it that he smoked over 10,000 in five years) which may well have contributed to his throat cancer of later life.
+   📉 Omission Rate: [[0.45]]
+   🧠 Word-Level Data:
+
+============================================================
+
+🆔 YAK_s188
+   📝 Sentence: His father, a tanner, and his mother were born in Pennsylvania.
+   📉 Omission Rate: [[0.5454545454545454]]
+   🧠 Word-Level Data:
+
+============================================================
+
+🆔 YAK_s189
+   📝 Sentence: Kennedy was a member of the prominent Kennedy political family.
+   📉 Omission Rate: [[0.6]]
+   🧠 Word-Level Data:
+
+============================================================
+
+🆔 YAK_s190
+   📝 Sentence: Considered the icon of American liberalism, Kennedy is the youngest person ever to be elected president of the country, at the age of 43.
+   📉 Omission Rate: [[0.5]]
+   🧠 Word-Level Data:
+
+============================================================
+
+🆔 YAK_s191
+   📝 Sentence: During this period, he published Profiles in Courage, highlighting eight instances in which U.S. Senators risked their careers by standing by their personal beliefs.
+   📉 Omission Rate: [[0.4166666666666667]]
+   🧠 Word-Level Data:
+
+============================================================
+
+🆔 YAK_s192
+   📝 Sentence: He was honorably discharged in early 1945, just a few months before the Japanese surrendered.
+   📉 Omission Rate: [[0.3333333333333333]]
+   🧠 Word-Level Data:
+
+============================================================
+
+🆔 YAK_s193
+   📝 Sentence: He was reelected twice, but had a mixed voting record, often diverging from President Harry S. Truman and the rest of the Democratic Party.
+   📉 Omission Rate: [[0.5]]
+   🧠 Word-Level Data:
+
+============================================================
+
+🆔 YAK_s194
+   📝 Sentence: However, the U.S. Navy accepted him in September of that year.
+   📉 Omission Rate: [[0.45454545454545453]]
+   🧠 Word-Level Data:
+
+============================================================
+
+🆔 YAK_s195
+   📝 Sentence: By the 1964 election, Reagan was an outspoken supporter of conservative Republican Barry Goldwater.
+   📉 Omission Rate: [[0.2857142857142857]]
+   🧠 Word-Level Data:
+
+============================================================
+
+🆔 YAK_s196
+   📝 Sentence: Though these requests were initially laughed off by Reagan, he says in his autobiography, he eventually gave in, after countless sleepless nights.""
+   📉 Omission Rate: [[0.36363636363636365]]
+   🧠 Word-Level Data:
+
+============================================================
+
+🆔 YAK_s197
+   📝 Sentence: His paternal great-grandfather, Michael Reagan, immigrated to the United States from Ballyporeen, County Tipperary, Ireland in the 1860s.
+   📉 Omission Rate: [[0.4444444444444444]]
+   🧠 Word-Level Data:
+
+============================================================
+
+🆔 YAK_s198
+   📝 Sentence: Prior to his immigration, the family name was spelled Regan.
+   📉 Omission Rate: [[0.5]]
+   🧠 Word-Level Data:
+
+============================================================
+
+🆔 YAK_s199
+   📝 Sentence: His maternal great-grandfather, John Wilson, immigrated to the United States from Paisley, Scotland in the early 1800s.
+   📉 Omission Rate: [[0.29411764705882354]]
+   🧠 Word-Level Data:
+
+============================================================
+
+🆔 YAK_s200
+   📝 Sentence: His presidency was marked by new economic policies, dubbed Reaganomics and a confrontational foreign policy towards the Soviet Union and Socialist movements around the world.
+   📉 Omission Rate: [[0.36]]
+   🧠 Word-Level Data:
+
+============================================================
+
+🆔 YAK_s201
+   📝 Sentence: Reagan tried repeatedly to go overseas for combat duty, but was turned down because of his astigmatism.
+   📉 Omission Rate: [[0.4117647058823529]]
+   🧠 Word-Level Data:
+
+============================================================
+
+🆔 YAK_s202
+   📝 Sentence: Reagan was reelected in a landslide in the 1984 presidential election, defeating Carter's Vice President Walter Mondale by winning 49 of 50 states and receiving nearly 60 percent of the popular vote.
+   📉 Omission Rate: [[0.3125]]
+   🧠 Word-Level Data:
+
+============================================================
+
+🆔 YAK_s203
+   📝 Sentence: Reagan developed an early gift for storytelling and acting.
+   📉 Omission Rate: [[0.4444444444444444]]
+   🧠 Word-Level Data:
+
+============================================================
+
+🆔 YAK_s204
+   📝 Sentence: He was a radio announcer as an affiliate of the Chicago Cubs baseball games, getting only the bare outlines of the game from a ticker and relying on his imagination and storytelling gifts to flesh out the game.
+   📉 Omission Rate: [[0.39473684210526316]]
+   🧠 Word-Level Data:
+
+============================================================
+
+🆔 YAK_s205
+   📝 Sentence: Once in 1934, during the ninth inning of a Cubs-St. Louis Cardinals game, the wire went dead.
+   📉 Omission Rate: [[0.4117647058823529]]
+   🧠 Word-Level Data:
+
+============================================================
+
+🆔 YAK_s206
+   📝 Sentence: Reagan smoothly improvised a fictional play-by-play (in which hitters on both teams fouled off pitches) until the wire was restored.
+   📉 Omission Rate: [[0.35]]
+   🧠 Word-Level Data:
+
+============================================================
+
+🆔 YAK_s207
+   📝 Sentence: When left-wing SLA terrorists kidnapped Patty Hearst in Berkeley and gave a list of demands that included free distribution of food to the poor, Reagan suggested that it would be a good time for an outbreak of botulism.
+   📉 Omission Rate: [[0.3684210526315789]]
+   🧠 Word-Level Data:
+
+============================================================
+
+🆔 YAK_s208
+   📝 Sentence: Hodgkin and Huxley shared the prize that year with John Carew Eccles, who was cited for research on synapses.
+   📉 Omission Rate: [[0.3157894736842105]]
+   🧠 Word-Level Data:
+
+============================================================
+
+🆔 YAK_s209
+   📝 Sentence: Hodgkin and Huxley's findings led the pair to hypothesize ion channels, which were confirmed only decades later.
+   📉 Omission Rate: [[0.17647058823529413]]
+   🧠 Word-Level Data:
+
+============================================================
+
+🆔 YAK_s210
+   📝 Sentence: He was named a first team All-American in his junior and senior seasons.
+   📉 Omission Rate: [[0.38461538461538464]]
+   🧠 Word-Level Data:
+
+============================================================
+
+🆔 YAK_s211
+   📝 Sentence: In 1986, Schwarzenegger married TV journalist Maria Shriver, niece of the late President of the United States John F. Kennedy.
+   📉 Omission Rate: [[0.45]]
+   🧠 Word-Level Data:
+
+============================================================
+
+🆔 YAK_s212
+   📝 Sentence: Klaas finished his career at Washington having played in 69 games, scoring ten goals and 21 assists.
+   📉 Omission Rate: [[0.17647058823529413]]
+   🧠 Word-Level Data:
+
+============================================================
+
+🆔 YAK_s213
+   📝 Sentence: He was drafted by the San Jose Earthquakes in the third round of the 2005 MLS SuperDraft, but opted to not show up for camp, instead signing with the nearby Sounders.
+   📉 Omission Rate: [[0.4838709677419355]]
+   🧠 Word-Level Data:
+
+============================================================
+
+🆔 YAK_s214
+   📝 Sentence: While enjoying popular but little critical success during his own lifetime, Kerouac is now considered one of America's most important authors.
+   📉 Omission Rate: [[0.42857142857142855]]
+   🧠 Word-Level Data:
+
+============================================================
+
+🆔 YAK_s215
+   📝 Sentence: Kerouac's spontaneous, confessional language style inspired other writers, including Tom Robbins, Richard Brautigan, Hunter S. Thompson, Ken Kesey, and Bob Dylan.
+   📉 Omission Rate: [[0.23809523809523808]]
+   🧠 Word-Level Data:
+
+============================================================
+
+🆔 YAK_s216
+   📝 Sentence: He started writing his first novel, called The Town and the City.
+   📉 Omission Rate: [[0.4166666666666667]]
+   🧠 Word-Level Data:
+
+============================================================
+
+🆔 YAK_s217
+   📝 Sentence: It was published in 1950 and earned him some respect as a writer.
+   📉 Omission Rate: [[0.38461538461538464]]
+   🧠 Word-Level Data:
+
+============================================================
+
+🆔 YAK_s218
+   📝 Sentence: His parents, Leo-Alcide Kerouac and Gabrielle-Ange Lévesque, were natives of the province of Quebec in Canada.
+   📉 Omission Rate: [[0.375]]
+   🧠 Word-Level Data:
+
+============================================================
+
+🆔 YAK_s219
+   📝 Sentence: Like many other Quebecers of their generation, the Lévesques and Kerouacs were part of the Quebec emigration to New England to find employment.
+   📉 Omission Rate: [[0.4782608695652174]]
+   🧠 Word-Level Data:
+
+============================================================
+
+🆔 YAK_s220
+   📝 Sentence: Jack didn't start to learn English until the age of six.
+   📉 Omission Rate: [[0.36363636363636365]]
+   🧠 Word-Level Data:
+
+============================================================
+
+🆔 YAK_s221
+   📝 Sentence: At home, he and his family spoke Quebec French.
+   📉 Omission Rate: [[0.3333333333333333]]
+   🧠 Word-Level Data:
+
+============================================================
+
+🆔 YAK_s222
+   📝 Sentence: That year, he also married Rose Fitzgerald, the daughter of John F. Fitzgerald, the Democrat mayor of Boston and probably the most recognized politician in the city.
+   📉 Omission Rate: [[0.37037037037037035]]
+   🧠 Word-Level Data:
+
+============================================================
+
+🆔 YAK_s223
+   📝 Sentence: At an early age, he was profoundly marked by the death of his elder brother Gérard, later prompting him to write the book Visions of Gerard.
+   📉 Omission Rate: [[0.4230769230769231]]
+   🧠 Word-Level Data:
+
+============================================================
+
+🆔 YAK_s224
+   📝 Sentence: He also played for the New Haven Eagles and Bronx Tigers of the Canadian-American Hockey League.
+   📉 Omission Rate: [[0.4375]]
+   🧠 Word-Level Data:
+
+============================================================
+
+🆔 YAK_s225
+   📝 Sentence: Besides his film roles, he appeared on the television screen often later is his career.
+   📉 Omission Rate: [[0.4]]
+   🧠 Word-Level Data:
+
+============================================================
+
+🆔 YAK_s226
+   📝 Sentence: For his contribution to the television industry, J. Carrol Naish has a star on the Hollywood Walk of Fame at 6145 Hollywood Blvd.
+   📉 Omission Rate: [[0.34782608695652173]]
+   🧠 Word-Level Data:
+
+============================================================
+
+🆔 YAK_s227
+   📝 Sentence: While Franklin was finding himself in London, Deborah married a man named John Rodgers.
+   📉 Omission Rate: [[0.2857142857142857]]
+   🧠 Word-Level Data:
+
+============================================================
+
+🆔 YAK_s228
+   📝 Sentence: This proved to be an regrettable decision.
+   📉 Omission Rate: [[0.14285714285714285]]
+   🧠 Word-Level Data:
+
+============================================================
+
+🆔 YAK_s229
+   📝 Sentence: With Rodgers' fate unknown, and bigamy an offense punishable by public whipping and imprisonment, Deborah was not free to remarry.
+   📉 Omission Rate: [[0.35]]
+   🧠 Word-Level Data:
+
+============================================================
+
+🆔 YAK_s230
+   📝 Sentence: When he first arrived he worked in several printer shops around town.
+   📉 Omission Rate: [[0.5833333333333334]]
+   🧠 Word-Level Data:
+
+============================================================
+
+🆔 YAK_s231
+   📝 Sentence: However, he was not satisfied by the immediate prospects.
+   📉 Omission Rate: [[0.4444444444444444]]
+   🧠 Word-Level Data:
+
+============================================================
+
+🆔 YAK_s232
+   📝 Sentence: His wife is Barbara Bush.
+   📉 Omission Rate: [[0.8]]
+   🧠 Word-Level Data:
+
+============================================================
+
+🆔 YAK_s233
+   📝 Sentence: Two weeks later she married Michael Jackson on May 18, 1994.
+   📉 Omission Rate: [[0.36363636363636365]]
+   🧠 Word-Level Data:
+
+============================================================
+
+🆔 YAK_s234
+   📝 Sentence: She was First Lady of the United States from 1993 to 2001, as the wife of President Bill Clinton.
+   📉 Omission Rate: [[0.47368421052631576]]
+   🧠 Word-Level Data:
+
+============================================================
+
+🆔 YAK_s235
+   📝 Sentence: Following this he returned to Philadelphia in 1726 with the help of a merchant named Thomas Denham, who gave Franklin a position as clerk, shopkeeper and bookkeeper in Denham's merchant business.
+   📉 Omission Rate: [[0.3548387096774194]]
+   🧠 Word-Level Data:
+
+============================================================
+
+🆔 YAK_s236
+   📝 Sentence: The cgs unit of electric charge has been named after him: one franklin (Fr) is equal to one statcoulomb.
+   📉 Omission Rate: [[0.42105263157894735]]
+   🧠 Word-Level Data:
+
+============================================================
+
+🆔 YAK_s237
+   📝 Sentence: His mother, Abiah Folger, was born in Nantucket, Massachusetts on August 15, 1667, to Peter Folger, a miller and schoolteacher, and his wife Mary Morrill a former indentured servant.
+   📉 Omission Rate: [[0.3448275862068966]]
+   🧠 Word-Level Data:
+
+============================================================
+
+🆔 YAK_s238
+   📝 Sentence: Sometime during the second half of 1683, the Franklins left England for Boston, Massachusetts; and while in Boston, they had several more children, including: Josiah Jr. (August 23, 1685), Ann (January 5, 1687), Joseph (February 5, 1688), and Joseph (June 30, 1689) (the first Joseph having died soon after birth).
+   📉 Omission Rate: [[0.34]]
+   🧠 Word-Level Data:
+
+============================================================
+
+🆔 YAK_s239
+   📝 Sentence: While the identity of William's mother remains unknown, perhaps the responsibility of an infant child gave Franklin a reason to take up residence with Deborah Read.
+   📉 Omission Rate: [[0.38461538461538464]]
+   🧠 Word-Level Data:
+
+============================================================
+
+🆔 YAK_s240
+   📝 Sentence: His father, Josiah Franklin, was a tallow chandler, a maker of candles, who married twice.
+   📉 Omission Rate: [[0.26666666666666666]]
+   🧠 Word-Level Data:
+
+============================================================
+
+🆔 YAK_s241
+   📝 Sentence: His schooling ended at ten and at 12 he became an apprentice to his brother James, a printer who published the New England Courant.
+   📉 Omission Rate: [[0.375]]
+   🧠 Word-Level Data:
+
+============================================================
+
+🆔 YAK_s242
+   📝 Sentence: While a printing apprentice he wrote under the pseudonym of 'Silence Dogood' who was ostensibly a middle-aged widow.
+   📉 Omission Rate: [[0.4444444444444444]]
+   🧠 Word-Level Data:
+
+============================================================
+
+🆔 YAK_s243
+   📝 Sentence: His brother and the Courant's readers did not initially know the real author.
+   📉 Omission Rate: [[0.3076923076923077]]
+   🧠 Word-Level Data:
+
+============================================================
+
+🆔 YAK_s244
+   📝 Sentence: His brother was not impressed when he discovered his popular correspondent was his younger brother.
+   📉 Omission Rate: [[0.4666666666666667]]
+   🧠 Word-Level Data:
+
+============================================================
+
+🆔 YAK_s245
+   📝 Sentence: He left his apprenticeship without permission and in so doing became a fugitive.
+   📉 Omission Rate: [[0.38461538461538464]]
+   🧠 Word-Level Data:
+
+============================================================
+
+🆔 YAK_s246
+   📝 Sentence: He entered the U.S. Army as a private in 1941, was commissioned, and served in the Pacific theater.
+   📉 Omission Rate: [[0.4444444444444444]]
+   🧠 Word-Level Data:
+
+============================================================
+
+🆔 YAK_s247
+   📝 Sentence: At the end of the war he was a captain on General Douglas MacArthur's intelligence staff.
+   📉 Omission Rate: [[0.375]]
+   🧠 Word-Level Data:
+
+============================================================
+
+🆔 YAK_s248
+   📝 Sentence: Early in life, he developed an interest in politics and history, and, during the war years, a special admiration for Winston Churchill, whom he would later cite as an important influence.
+   📉 Omission Rate: [[0.4838709677419355]]
+   🧠 Word-Level Data:
+
+============================================================
+
+🆔 YAK_s249
+   📝 Sentence: After he left the Pentagon, he became publisher and chairman of Forbes magazine, where over the next decade he wrote frequently on defense and national security issues.
+   📉 Omission Rate: [[0.48148148148148145]]
+   🧠 Word-Level Data:
+
+============================================================
+
+🆔 YAK_s250
+   📝 Sentence: In 1990, he wrote Fighting for Peace, an account of his Pentagon years; in 1996, Weinberger co-authored a book entitled The Next War, which raised questions about the adequacy of U.S. military capabilities following the end of the Cold War.
+   📉 Omission Rate: [[0.5]]
+   🧠 Word-Level Data:
+
+============================================================
+
+🆔 YAK_s251
+   📝 Sentence: After he published his book, his colleages from the Reagan administration broke contact and refused to speak with him.
+   📉 Omission Rate: [[0.47368421052631576]]
+   🧠 Word-Level Data:
+
+============================================================
+
+🆔 YAK_s252
+   📝 Sentence: She died in Poughkeepsie, New York of heart failure, which was chiefly due to her diabetes.
+   📉 Omission Rate: [[0.4375]]
+   🧠 Word-Level Data:
+
+============================================================
+
+🆔 YAK_s253
+   📝 Sentence: Mildred was the sister of Al Rinker, who also sang with Paul Whiteman.
+   📉 Omission Rate: [[0.3076923076923077]]
+   🧠 Word-Level Data:
+
+============================================================
+
+🆔 YAK_s254
+   📝 Sentence: He is the leader of the Adalet ve Kalkinma Partisi (AK Party, or Justice and Development Party).
+   📉 Omission Rate: [[0.17647058823529413]]
+   🧠 Word-Level Data:
+
+============================================================
+
+🆔 YAK_s255
+   📝 Sentence: Erdoğan played semi-professional football for 16 years and worked for Istanbul's municipal transport company, and became active in politics with the now-defunct Islamist National Salvation Party (Milli Selâmet Partisi), led by Necmettin Erbakan.
+   📉 Omission Rate: [[0.24242424242424243]]
+   🧠 Word-Level Data:
+
+============================================================
+
+🆔 YAK_s256
+   📝 Sentence: Soon after he was born, he moved to New York with his father, where he began acting and playing music.
+   📉 Omission Rate: [[0.5]]
+   🧠 Word-Level Data:
+
+============================================================
+
+🆔 YAK_s257
+   📝 Sentence: He soon recorded Desireless, and it became a hit across Scandinavia and the rest of Europe, and an American release came in 1998.
+   📉 Omission Rate: [[0.4782608695652174]]
+   🧠 Word-Level Data:
+
+============================================================
+
+🆔 YAK_s258
+   📝 Sentence: In 1912, his interests developed into using his mathematical skills assisting Henry Moseley on X-ray diffraction.
+   📉 Omission Rate: [[0.3125]]
+   🧠 Word-Level Data:
+
+============================================================
+
+🆔 YAK_s259
+   📝 Sentence: He is currently the 46th Vice President of the United States under President George W. Bush.
+   📉 Omission Rate: [[0.375]]
+   🧠 Word-Level Data:
+
+============================================================
+
+🆔 YAK_s260
+   📝 Sentence: Under President Gerald Ford, Cheney became Assistant to the President and the youngest White House Chief of Staff in history.
+   📉 Omission Rate: [[0.3]]
+   🧠 Word-Level Data:
+
+============================================================
+
+🆔 YAK_s261
+   📝 Sentence: He was campaign manager for Ford's 1976 presidential campaign, while James Baker served as campaign chairman.
+   📉 Omission Rate: [[0.25]]
+   🧠 Word-Level Data:
+
+============================================================
+
+🆔 YAK_s262
+   📝 Sentence: However, a police arrest card similar to the one that haunted President George W. Bush and maintained by the Rock Springs Police Department shows that Cheney was fined $100 for his second DWI conviction.
+   📉 Omission Rate: [[0.38235294117647056]]
+   🧠 Word-Level Data:
+
+============================================================
+
+🆔 YAK_s263
+   📝 Sentence: At the time, it was not possible for the authorities in each area to link the two convictions which would have resulted in the second offence being viewed much more seriously.
+   📉 Omission Rate: [[0.4838709677419355]]
+   🧠 Word-Level Data:
+
+============================================================
+
+🆔 YAK_s264
+   📝 Sentence: Since his second Wyoming arrest, Cheney has had no further convictions.
+   📉 Omission Rate: [[0.36363636363636365]]
+   🧠 Word-Level Data:
+
+============================================================
+
+🆔 YAK_s265
+   📝 Sentence: One of his first known ancestors was Ralph de Chesney, Sire of Quesnay who fought on the side of William the Conqueror in the Battle of Hastings in 1066.
+   📉 Omission Rate: [[0.4827586206896552]]
+   🧠 Word-Level Data:
+
+============================================================
+
+🆔 YAK_s266
+   📝 Sentence: Cheney was elected to represent Wyoming in the U.S. House of Representatives to replace Teno Roncalio, who had resigned from Congress.
+   📉 Omission Rate: [[0.3333333333333333]]
+   🧠 Word-Level Data:
+
+============================================================
+
+🆔 YAK_s267
+   📝 Sentence: George W. Bush in March or April, 2005, to be General Counsel of the Department of Homeland Security.
+   📉 Omission Rate: [[0.2777777777777778]]
+   🧠 Word-Level Data:
+
+============================================================
+
+🆔 YAK_s268
+   📝 Sentence: The Perrys have four children.
+   📉 Omission Rate: [[0.6]]
+   🧠 Word-Level Data:
+
+============================================================
+
+🆔 YAK_s269
+   📝 Sentence: When he went to the nearby Shrewsbury School the next year, he lived there as a 'boarder'.
+   📉 Omission Rate: [[0.5294117647058824]]
+   🧠 Word-Level Data:
+
+============================================================
+
+🆔 YAK_s270
+   📝 Sentence: He served in the United States Army in World War II, then got a law degree from Tulane University.
+   📉 Omission Rate: [[0.42105263157894735]]
+   🧠 Word-Level Data:
+
+============================================================
+
+🆔 YAK_s271
+   📝 Sentence: She currently works for the State Department's Near East Affairs Bureau.
+   📉 Omission Rate: [[0.36363636363636365]]
+   🧠 Word-Level Data:
+
+============================================================
+
+🆔 YAK_s272
+   📝 Sentence: Mary is one of her father's top campaign aides and closest confidantes and lives in Denver, Colorado.
+   📉 Omission Rate: [[0.4117647058823529]]
+   🧠 Word-Level Data:
+
+============================================================
+
+🆔 YAK_s273
+   📝 Sentence: He decided after three semesters to take some time off from Yale, on account of difficulty with his studies.
+   📉 Omission Rate: [[0.42105263157894735]]
+   🧠 Word-Level Data:
+
+============================================================
+
+🆔 YAK_s274
+   📝 Sentence: She has authored or co-authored eight books and numerous articles.
+   📉 Omission Rate: [[0.3]]
+   🧠 Word-Level Data:
+
+============================================================
+
+🆔 YAK_s275
+   📝 Sentence: She served from 1986 to 1996 as Chair of the National Endowment for the Humanities, appointed by Ronald Reagan.
+   📉 Omission Rate: [[0.42105263157894735]]
+   🧠 Word-Level Data:
+
+============================================================
+
+🆔 YAK_s276
+   📝 Sentence: She was at one time a co-host on CNN's Crossfire.
+   📉 Omission Rate: [[0.3]]
+   🧠 Word-Level Data:
+
+============================================================
+
+🆔 YAK_s277
+   📝 Sentence: After studying at the Louisiana State University he joined the Monroe Police Department.
+   📉 Omission Rate: [[0.15384615384615385]]
+   🧠 Word-Level Data:
+
+============================================================
+
+🆔 YAK_s278
+   📝 Sentence: She is now a public speaker and author, and a senior fellow at the American Enterprise Institute.
+   📉 Omission Rate: [[0.4117647058823529]]
+   🧠 Word-Level Data:
+
+============================================================
+
+🆔 YAK_s279
+   📝 Sentence: He received his bachelor's degree in 1965 and master's degree in political science in 1966 both from the University of Wyoming.
+   📉 Omission Rate: [[0.3333333333333333]]
+   🧠 Word-Level Data:
+
+============================================================
+
+🆔 YAK_s280
+   📝 Sentence: Cheney's former chief of staff, Lewis Libby, is one of the main figures under investigation.
+   📉 Omission Rate: [[0.3333333333333333]]
+   🧠 Word-Level Data:
+
+============================================================
+
+🆔 YAK_s281
+   📝 Sentence: On October 28, Libby was indicted on five felony counts.
+   📉 Omission Rate: [[0.6]]
+   🧠 Word-Level Data:
+
+============================================================
+
+🆔 YAK_s282
+   📝 Sentence: He was United States Secretary of Defense from 1987 until 1989.
+   📉 Omission Rate: [[0.18181818181818182]]
+   🧠 Word-Level Data:
+
+============================================================
+
+🆔 YAK_s283
+   📝 Sentence: He was undersecretary of Health, Education and Welfare when Weinberger was secretary during the Nixon administration.
+   📉 Omission Rate: [[0.375]]
+   🧠 Word-Level Data:
+
+============================================================
+
+🆔 YAK_s284
+   📝 Sentence: Carlucci was deputy defense secretary from 1981 until 1986, national security advisor from 1986 until 1987, and defense secretary in 1987, following the resignation of Weinberger, his nomination by President Ronald Reagan and his confirmation in the Senate by a vote of 91 to 1.
+   📉 Omission Rate: [[0.3111111111111111]]
+   🧠 Word-Level Data:
+
+============================================================
+
+🆔 YAK_s285
+   📝 Sentence: He was reportedly less hard-line in policies toward the Soviet Union than Weinberger.
+   📉 Omission Rate: [[0.38461538461538464]]
+   🧠 Word-Level Data:
+
+============================================================
+
+🆔 YAK_s286
+   📝 Sentence: He was a naval officer from 1952-54.
+   📉 Omission Rate: [[0.42857142857142855]]
+   🧠 Word-Level Data:
+
+============================================================
+
+🆔 YAK_s287
+   📝 Sentence: During his time, he also befriended another actor named Grant Heslov, a close friend and frequent collaborator with Clooney who co-wrote Good Night, and Good Luck., and is the president of Clooney and director Steven Soderbergh's production company Section 8 Entertainment.
+   📉 Omission Rate: [[0.36585365853658536]]
+   🧠 Word-Level Data:
+
+============================================================
+
+🆔 YAK_s288
+   📝 Sentence: After the show was cancelled, he played a handyman on the series The Facts of Life.
+   📉 Omission Rate: [[0.5]]
+   🧠 Word-Level Data:
+
+============================================================
+
+🆔 YAK_s289
+   📝 Sentence: He made his debut as a film director in the 2002 feature Confessions of a Dangerous Mind, an adaptation of the implausible autobiography of groundbreaking TV producer Chuck Barris.
+   📉 Omission Rate: [[0.4482758620689655]]
+   🧠 Word-Level Data:
+
+============================================================
+
+🆔 YAK_s290
+   📝 Sentence: Lawford later admitted the most terrifying experience of his career was the first musical number he performed.
+   📉 Omission Rate: [[0.47058823529411764]]
+   🧠 Word-Level Data:
+
+============================================================
+
+🆔 YAK_s291
+   📝 Sentence: Lawford also made his first comedy that same year My Brother Talks To Horses (1947).
+   📉 Omission Rate: [[0.26666666666666666]]
+   🧠 Word-Level Data:
+
+============================================================
+
+🆔 YAK_s292
+   📝 Sentence: It was in Good News (1947) that Lawford won his greatest acclaim as an actor.
+   📉 Omission Rate: [[0.4666666666666667]]
+   🧠 Word-Level Data:
+
+============================================================
+
+🆔 YAK_s293
+   📝 Sentence: He also got to dance and sing as well and held his own against the other cast.
+   📉 Omission Rate: [[0.4117647058823529]]
+   🧠 Word-Level Data:
+
+============================================================
+
+🆔 YAK_s294
+   📝 Sentence: He was the victim of sexual abuse several times in childhood.
+   📉 Omission Rate: [[0.45454545454545453]]
+   🧠 Word-Level Data:
+
+============================================================
+
+🆔 YAK_s295
+   📝 Sentence: Also as a child he severely injured his arm when he put the arm through a door's glass pane.
+   📉 Omission Rate: [[0.47368421052631576]]
+   🧠 Word-Level Data:
+
+============================================================
+
+🆔 YAK_s296
+   📝 Sentence: Doctors were able to save the arm, but the injury bothered him for many years.
+   📉 Omission Rate: [[0.4666666666666667]]
+   🧠 Word-Level Data:
+
+============================================================
+
+🆔 YAK_s297
+   📝 Sentence: The arm injury kept him from being drafted into the armed forces for the Second World War.
+   📉 Omission Rate: [[0.29411764705882354]]
+   🧠 Word-Level Data:
+
+============================================================
+
+🆔 YAK_s298
+   📝 Sentence: Lawford's first major movie role was A Yank At Eton (1942).
+   📉 Omission Rate: [[0.2727272727272727]]
+   🧠 Word-Level Data:
+
+============================================================
+
+🆔 YAK_s299
+   📝 Sentence: He played a snobby bully opposite Mickey Rooney.
+   📉 Omission Rate: [[0.625]]
+   🧠 Word-Level Data:
+
+============================================================
+
+🆔 YAK_s300
+   📝 Sentence: The picture was a smash hit and Lawford's performance was widely praised.
+   📉 Omission Rate: [[0.25]]
+   🧠 Word-Level Data:
+
+============================================================
+
+🆔 YAK_s301
+   📝 Sentence: Page recorded several live comedy albums for the Laff Records label in the late 1960's and early 1970's; One release, Watch It Sucker!, was titled after Aunt Esther's catchphrase to cash in on her newfound TV fame.
+   📉 Omission Rate: [[0.32432432432432434]]
+   🧠 Word-Level Data:
+
+============================================================
+
+🆔 YAK_s302
+   📝 Sentence: Frank J. Howard (March 25, 1909 - January 26, 1996) was an American college football player and coach.
+   📉 Omission Rate: [[0.3333333333333333]]
+   🧠 Word-Level Data:
+
+============================================================
+
+🆔 YAK_s303
+   📝 Sentence: He played college football for Alabama and was a teammate of legendary coach Bear Bryant.
+   📉 Omission Rate: [[0.4]]
+   🧠 Word-Level Data:
+
+============================================================
+
+🆔 YAK_s304
+   📝 Sentence: After a career-ending injury, Howard joined the staff at Clemson College and became head coach in 1939.
+   📉 Omission Rate: [[0.4117647058823529]]
+   🧠 Word-Level Data:
+
+============================================================
+
+🆔 YAK_s305
+   📝 Sentence: He was inducted into the College Football Hall of Fame, the South Carolina Sports Hall of Fame, and the Clemson Ring of Honor.
+   📉 Omission Rate: [[0.391304347826087]]
+   🧠 Word-Level Data:
+
+============================================================
+
+🆔 YAK_s306
+   📝 Sentence: Howard was born at Barlow Bend, Alabama ("three wagon greasin's from Mobile").
+   📉 Omission Rate: [[0.25]]
+   🧠 Word-Level Data:
+
+============================================================
+
+🆔 YAK_s307
+   📝 Sentence: John Fitzgerald Kennedy (May 29, 1917 - November 22, 1963), often referred to as Jack Kennedy or JFK, was the 35th President of the United States.
+   📉 Omission Rate: [[0.2692307692307692]]
+   🧠 Word-Level Data:
+
+============================================================
+
+🆔 YAK_s308
+   📝 Sentence: John Fitzgerald Kennedy (May 29, 1917 - November 22, 1963), also known as JFK, was the 35th president of the United States of America.
+   📉 Omission Rate: [[0.375]]
+   🧠 Word-Level Data:
+
+============================================================
+
+🆔 YAK_s309
+   📝 Sentence: He was the youngest president ever elected and the only Roman Catholic president.
+   📉 Omission Rate: [[0.38461538461538464]]
+   🧠 Word-Level Data:
+
+============================================================
+
+🆔 YAK_s310
+   📝 Sentence: Kennedy is also the only Roman Catholic ever to become President, the first president to serve who was born in the 20th century, the last to die while still in office, the last Democrat from the North to be elected, and the last to be elected while serving in the U.S. Senate.
+   📉 Omission Rate: [[0.38461538461538464]]
+   🧠 Word-Level Data:
+
+============================================================
+
+🆔 YAK_s311
+   📝 Sentence: Another example of Kennedy's belief in the ability of nonmilitary power to improve the world was the creation of the Peace Corps, one of his first acts as president.
+   📉 Omission Rate: [[0.41379310344827586]]
+   🧠 Word-Level Data:
+
+============================================================
+
+🆔 YAK_s312
+   📝 Sentence: Kennedy married his second wife Jacqueline Bouvier on September 12, 1953.
+   📉 Omission Rate: [[0.09090909090909091]]
+   🧠 Word-Level Data:
+
+============================================================
+
+🆔 YAK_s313
+   📝 Sentence: During this period, he published Profiles in Courage, highlighting eight instances in which U.S. Senators risked their careers by standing by their personal beliefs.
+   📉 Omission Rate: [[0.4166666666666667]]
+   🧠 Word-Level Data:
+
+============================================================
+
+🆔 YAK_s314
+   📝 Sentence: The book was awarded the 1957 Pulitzer Prize for Biography.
+   📉 Omission Rate: [[0.4]]
+   🧠 Word-Level Data:
+
+============================================================
+
+🆔 YAK_s315
+   📝 Sentence: Kennedy's other decorations of the Second World War include the Purple Heart, Asiatic-Pacific Campaign Medal, and the World War II Victory Medal.
+   📉 Omission Rate: [[0.36363636363636365]]
+   🧠 Word-Level Data:
+
+============================================================
+
+🆔 YAK_s316
+   📝 Sentence: In 1958, Kennedy published the first edition of his book A Nation of Immigrants, closely following his involvement in the Displaced Persons Act and the 1957 bill to bring families together.
+   📉 Omission Rate: [[0.3225806451612903]]
+   🧠 Word-Level Data:
+
+============================================================
+
+🆔 YAK_s317
+   📝 Sentence: After World War II, Kennedy entered politics (partly to fill the void of his popular brother, Joseph P. Kennedy, Jr., on whom his family had pinned many of their hopes but who was killed in the war).
+   📉 Omission Rate: [[0.40540540540540543]]
+   🧠 Word-Level Data:
+
+============================================================
+
+🆔 YAK_s318
+   📝 Sentence: In 1946, Representative James Michael Curley vacated his seat in an overwhelmingly Democratic district to become mayor of Boston and Kennedy ran for that seat, beating his Republican opponent by a large margin.
+   📉 Omission Rate: [[0.42424242424242425]]
+   🧠 Word-Level Data:
+
+============================================================
+
+🆔 YAK_s319
+   📝 Sentence: He was reelected twice, but had a mixed voting record, often diverging from President Harry S. Truman and the rest of the Democratic Party.
+   📉 Omission Rate: [[0.5]]
+   🧠 Word-Level Data:
+
+============================================================
+
+🆔 YAK_s320
+   📝 Sentence: In the spring of 1941, Kennedy volunteered for the U.S. Army, but was rejected, mainly because of his troublesome back.
+   📉 Omission Rate: [[0.35]]
+   🧠 Word-Level Data:
+
+============================================================
+
+🆔 YAK_s321
+   📝 Sentence: However, the U.S. Navy accepted him in September of that year.
+   📉 Omission Rate: [[0.5454545454545454]]
+   🧠 Word-Level Data:
+
+============================================================
+
+🆔 YAK_s322
+   📝 Sentence: He participated in various commands in the Pacific Theater and earned the rank of lieutenant, commanding a patrol torpedo boat or PT boat.
+   📉 Omission Rate: [[0.391304347826087]]
+   🧠 Word-Level Data:
+
+============================================================
+
+🆔 YAK_s323
+   📝 Sentence: George David Birkhoff (21 March 1884 - 12 November 1944) was an American mathematician, and one of the most important leaders in mathematics in the USA in his generation.
+   📉 Omission Rate: [[0.3448275862068966]]
+   🧠 Word-Level Data:
+
+============================================================
+
+🆔 YAK_s324
+   📝 Sentence: He was born in Overisel, Michigan.
+   📉 Omission Rate: [[0.6666666666666666]]
+   🧠 Word-Level Data:
+
+============================================================
+
+🆔 YAK_s325
+   📝 Sentence: In 1923 he was awarded the inaugural Bôcher Memorial Prize by the American Mathematical Society.
+   📉 Omission Rate: [[0.26666666666666666]]
+   🧠 Word-Level Data:
+
+============================================================
+
+🆔 YAK_s326
+   📝 Sentence: The mathematician Garrett Birkhoff (1911-1996) was his son.
+   📉 Omission Rate: [[0.25]]
+   🧠 Word-Level Data:
+
+============================================================
+
+🆔 YAK_s327
+   📝 Sentence: Webster English Young (December 3, 1932 - December 13, 2003) was an American jazz trumpeter and cornetist.
+   📉 Omission Rate: [[0.23529411764705882]]
+   🧠 Word-Level Data:
+
+============================================================
+
+🆔 YAK_s328
+   📝 Sentence: He was noted for his lyrical playing, and performed with John Coltrane, Dexter Gordon, Hampton Hawes, Jackie McLean, and Ike and Tina Turner, among others.
+   📉 Omission Rate: [[0.32]]
+   🧠 Word-Level Data:
+
+============================================================
+
+🆔 YAK_s329
+   📝 Sentence: He later became an educator, teaching music theory at the University of the District of Columbia; he was also director of the District of Columbia Music Center jazz workshop band.
+   📉 Omission Rate: [[0.43333333333333335]]
+   🧠 Word-Level Data:
+
+============================================================
+
+🆔 YAK_s330
+   📝 Sentence: John Ellis "Jeb" Bush (born February 11, 1953), a Republican, is the forty-third and current Governor of Florida.
+   📉 Omission Rate: [[0.3888888888888889]]
+   🧠 Word-Level Data:
+
+============================================================
+
+🆔 YAK_s331
+   📝 Sentence: He is a prominent member of the Bush family, the younger brother of President George W. Bush and the second son of former President George H. W. Bush and Barbara Bush.
+   📉 Omission Rate: [[0.3870967741935484]]
+   🧠 Word-Level Data:
+
+============================================================
+
+🆔 YAK_s332
+   📝 Sentence: After earning his degree, Bush went to work in an entry level position in the international division of Texas Commerce Bank, which was run by Ben Love.
+   📉 Omission Rate: [[0.4444444444444444]]
+   🧠 Word-Level Data:
+
+============================================================
+
+🆔 YAK_s333
+   📝 Sentence: Following the 1980 presidential election, Bush and his family moved to Miami-Dade County, Florida.
+   📉 Omission Rate: [[0.21428571428571427]]
+   🧠 Word-Level Data:
+
+============================================================
+
+🆔 YAK_s334
+   📝 Sentence: He took a job in real estate with Armando Codina, a 32-year-old Cuban immigrant and self-made American millionaire.
+   📉 Omission Rate: [[0.3333333333333333]]
+   🧠 Word-Level Data:
+
+============================================================
+
+🆔 YAK_s335
+   📝 Sentence: Bush co-founded the first charter school in the State of Florida: Liberty City Charter School, a grades K-6 elementary school.
+   📉 Omission Rate: [[0.3]]
+   🧠 Word-Level Data:
+
+============================================================
+
+🆔 YAK_s336
+   📝 Sentence: [4] Situated in Liberty City, Dade County, the school is located just outside of greater Miami, in an area plagued by poverty.
+   📉 Omission Rate: [[0.36363636363636365]]
+   🧠 Word-Level Data:
+
+============================================================
+
+🆔 YAK_s337
+   📝 Sentence: The co-founder, working alongside Bush as a partner, was T. Williard Fair, a well-known local black activist and head of the Greater Miami Urban League.
+   📉 Omission Rate: [[0.32]]
+   🧠 Word-Level Data:
+
+============================================================
+
+🆔 YAK_s338
+   📝 Sentence: Governor Buddy MacKay (55% to 45%) to become governor, after courting moderate voters and Hispanics.
+   📉 Omission Rate: [[0.13333333333333333]]
+   🧠 Word-Level Data:
+
+============================================================
+
+🆔 YAK_s339
+   📝 Sentence: He then enrolled at Phillips Andover, a private boarding school in Massachusetts already attended by his brother George.
+   📉 Omission Rate: [[0.3333333333333333]]
+   🧠 Word-Level Data:
+
+============================================================
+
+🆔 YAK_s340
+   📝 Sentence: At the urging of his wife, Columba, a devout Mexican Catholic, the Protestant Bush became a Roman Catholic.
+   📉 Omission Rate: [[0.2777777777777778]]
+   🧠 Word-Level Data:
+
+============================================================
+
+🆔 YAK_s341
+   📝 Sentence: Bush attended the University of Texas at Austin, where he graduated Phi Beta Kappa with a Bachelor's degree in Latin American Studies in 1973, taking only two and a half years to complete his work, and obtaining generally excellent grades.
+   📉 Omission Rate: [[0.475]]
+   🧠 Word-Level Data:
+
+============================================================
+
+🆔 YAK_s342
+   📝 Sentence: He regularly delivers speeches in both English and Spanish due to the large number of Spanish speaking residents of Florida.
+   📉 Omission Rate: [[0.35]]
+   🧠 Word-Level Data:
+
+============================================================
+
+🆔 YAK_s343
+   📝 Sentence: Their three children, now grown, are George P. (recently married), John E. "Jeb" Bush Jr. and Noelle.
+   📉 Omission Rate: [[0.058823529411764705]]
+   🧠 Word-Level Data:
+
+============================================================
+
+🆔 YAK_s344
+   📝 Sentence: In November 1977 he was sent to the Venezuelan capital of Caracas, in South America, to open a new operation for the bank.
+   📉 Omission Rate: [[0.391304347826087]]
+   🧠 Word-Level Data:
+
+============================================================
+
+🆔 YAK_s345
+   📝 Sentence: When Bush was six years old, the family moved to Houston, Texas.
+   📉 Omission Rate: [[0.3333333333333333]]
+   🧠 Word-Level Data:
+
+============================================================
+
+🆔 YAK_s346
+   📝 Sentence: Bush stayed in Houston with another family to finish the school year, and spent most summers and holidays at the family estate, known as the Bush Compound.
+   📉 Omission Rate: [[0.37037037037037035]]
+   🧠 Word-Level Data:
+
+============================================================
+
+🆔 YAK_s347
+   📝 Sentence: When Bush was seventeen, he went to Leon, Mexico, as part of his school's student exchange program.
+   📉 Omission Rate: [[0.35294117647058826]]
+   🧠 Word-Level Data:
+
+============================================================
+
+🆔 YAK_s348
+   📝 Sentence: While attending a motorcycle race, he met a local girl named Columba Garnica Gallo, whom he eventually married.
+   📉 Omission Rate: [[0.3888888888888889]]
+   🧠 Word-Level Data:
+
+============================================================
+
+🆔 YAK_s349
+   📝 Sentence: Jeb Bush was born in Midland, Texas, where his father was running an oil drilling company.
+   📉 Omission Rate: [[0.5]]
+   🧠 Word-Level Data:
+
+============================================================
+

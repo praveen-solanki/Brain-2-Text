@@ -1,0 +1,212 @@
+import numpy as np
+import pickle
+from sklearn.model_selection import train_test_split
+import torch
+import torch.nn as nn
+import torch.nn.functional as F
+
+# -----------------------------
+# Load and Preprocess EEG Data
+# -----------------------------
+with open(R'C:\Users\praveen solanki\Desktop\DL\eeg2text\Complete\resampled_med_samples_10.pkl', 'rb') as f:
+    data = pickle.load(f)
+
+eeg_list = []
+for sample in data:
+    eeg = sample['eeg']
+    if eeg.shape == (101, 105):  # expected shape
+        eeg_list.append(eeg)
+    else:
+        print(f"Skipping sample with shape: {eeg.shape}")
+
+eeg_data = np.stack(eeg_list, axis=0)  # shape: (N, 101, 105)
+X = eeg_data.astype('float32').reshape(-1, 1, 101, 105)
+
+# Validate input data
+if np.any(np.isnan(X)) or np.any(np.isinf(X)):
+    raise ValueError("Input data contains NaN or inf values")
+
+X_train, X_temp = train_test_split(X, test_size=0.3, random_state=42)
+X_val, X_test = train_test_split(X_temp, test_size=0.5, random_state=42)
+
+# Prepare labels
+y_train = np.array([1 if data[i]['word'].lower() == 'car' else 0 for i in range(len(data))][:len(X_train)])
+if np.any(np.isnan(y_train)) or np.any(np.isinf(y_train)):
+    raise ValueError("Labels contain NaN or inf values")
+
+# -----------------------------
+# Squeeze-and-Excitation Block
+# -----------------------------
+class SEBlock(nn.Module):
+    def __init__(self, channels, reduction=4):
+        super(SEBlock, self).__init__()
+        self.avg_pool = nn.AdaptiveAvgPool2d(1)
+        self.fc1 = nn.Linear(channels, channels // reduction)
+        self.fc2 = nn.Linear(channels // reduction, channels)
+    
+    def forward(self, x):
+        b, c, _, _ = x.size()
+        y = self.avg_pool(x).view(b, c)
+        y = F.relu(self.fc1(y))
+        y = torch.sigmoid(self.fc2(y)).view(b, c, 1, 1)
+        return x * y
+
+# -----------------------------
+# Enhanced EEGNet Architecture
+# -----------------------------
+class EnhancedEEGNet(nn.Module):
+    def __init__(self, output_dim=256):
+        super(EnhancedEEGNet, self).__init__()
+        
+        # Layer 1: Temporal Convolution
+        self.conv1 = nn.Conv2d(1, 32, (1, 64))  # Input: (B, 1, 101, 105) → (B, 32, 101, 42)
+        self.batchnorm1 = nn.BatchNorm2d(32, affine=False)
+        self.se1 = SEBlock(32)
+        
+        # Layer 2: Depthwise Convolution with Multi-scale
+        self.padding1 = nn.ZeroPad2d((16, 17, 0, 1))  # → (B, 32, 102, 75)
+        self.conv2a = nn.Conv2d(32, 16, (2, 32))  # → (B, 16, 101, 44)
+        self.conv2b = nn.Conv2d(32, 16, (2, 16))  # → (B, 16, 101, 60)
+        self.batchnorm2 = nn.BatchNorm2d(32, affine=False)  # After concat: 16 + 16 = 32
+        self.pooling2 = nn.MaxPool2d(2, 4)  # → (B, 32, 50, 11)
+        self.se2 = SEBlock(32)
+        
+        # Layer 3: Separable Convolution
+        self.padding2 = nn.ZeroPad2d((2, 1, 4, 3))  # → (B, 32, 57, 14)
+        self.conv3 = nn.Conv2d(32, 8, (8, 4))  # → (B, 8, 50, 11)
+        self.batchnorm3 = nn.BatchNorm2d(8, affine=False)
+        self.pooling3 = nn.MaxPool2d((2, 4))  # → (B, 8, 12, 2)
+        self.se3 = SEBlock(8)
+        
+        # Residual Connection
+        self.res_conv = nn.Conv2d(1, 8, (1, 1), bias=False)  # Match conv3 output channels
+        
+        # Optional FC layer
+        self.fc = nn.Linear(8 * 12 * 2, output_dim) if output_dim != 8 * 12 * 2 else None  # 8 * 12 * 2 = 192
+
+    def forward(self, x):
+        try:
+            # Residual input
+            residual = self.res_conv(x)
+            
+            # Layer 1
+            x = F.elu(self.conv1(x))  # (B, 32, 101, 42)
+            x = self.batchnorm1(x)
+            x = self.se1(x)
+            x = F.dropout(x, 0.3)
+            
+            # Layer 2: Multi-scale
+            x = self.padding1(x)  # (B, 32, 102, 75)
+            x1 = self.conv2a(x)  # (B, 16, 101, 44)
+            x2 = self.conv2b(x)  # (B, 16, 101, 60)
+            # Crop x2 to match x1's width (44)
+            crop_left = (x2.size(3) - x1.size(3)) // 2
+            crop_right = x2.size(3) - x1.size(3) - crop_left
+            x2 = x2[:, :, :, crop_left:x2.size(3)-crop_right]  # (B, 16, 101, 44)
+            x = torch.cat([x1, x2], dim=1)  # (B, 32, 101, 44)
+            x = self.batchnorm2(x)
+            x = F.elu(x)
+            x = self.se2(x)
+            x = F.dropout(x, 0.3)
+            x = self.pooling2(x)  # (B, 32, 50, 11)
+            
+            # Layer 3
+            x = self.padding2(x)  # (B, 32, 57, 14)
+            x = F.elu(self.conv3(x))  # (B, 8, 50, 11)
+            x = self.batchnorm3(x)
+            x = self.se3(x)
+            x = F.dropout(x, 0.3)
+            x = self.pooling3(x)  # (B, 8, 12, 2)
+            
+            # Residual connection
+            residual = F.interpolate(residual, size=x.shape[2:], mode='bilinear', align_corners=False)
+            x = x + residual
+            
+            # Flatten
+            x = x.view(x.size(0), -1)  # (B, 8 * 12 * 2 = 192)
+            
+            # Optional FC layer
+            if self.fc is not None:
+                x = self.fc(x)  # (B, output_dim)
+            
+            return x
+        except Exception as e:
+            print(f"Error in EnhancedEEGNet forward: {e}, Input shape: {x.shape}")
+            raise
+
+# -----------------------------
+# Training Loop
+# -----------------------------
+net = EnhancedEEGNet(output_dim=1).cuda()  # output_dim=1 for binary classification
+criterion = nn.BCEWithLogitsLoss()  # Combines sigmoid and BCELoss
+optimizer = torch.optim.Adam(net.parameters(), lr=0.001, weight_decay=1e-5)
+epochs = 20
+batch_size = 32
+
+for epoch in range(epochs):
+    net.train()
+    running_loss = 0.0
+    for i in range(0, len(X_train), batch_size):
+        inputs = torch.from_numpy(X_train[i:i+batch_size]).cuda()
+        labels = torch.FloatTensor(y_train[i:i+batch_size].reshape(-1, 1)).cuda()
+        
+        # Validate inputs and labels
+        if torch.any(torch.isnan(inputs)) or torch.any(torch.isinf(inputs)):
+            print(f"NaN or inf detected in inputs at batch {i}")
+            continue
+        if torch.any(torch.isnan(labels)) or torch.any(torch.isinf(labels)):
+            print(f"NaN or inf detected in labels at batch {i}")
+            continue
+        
+        optimizer.zero_grad()
+        outputs = net(inputs)
+        
+        # Debug outputs
+        if torch.any(torch.isnan(outputs)) or torch.any(torch.isinf(outputs)):
+            print(f"NaN or inf detected in outputs at batch {i}")
+            continue
+        print(f"Batch {i}, Outputs range: [{outputs.min().item()}, {outputs.max().item()}]")
+        
+        loss = criterion(outputs, labels)
+        loss.backward()
+        optimizer.step()
+        running_loss += loss.item()
+    
+    print(f"Epoch {epoch+1}, Loss: {running_loss}")
+
+# Save trained model
+torch.save(net.state_dict(), 'trained_enhanced_eegnet.pth')
+
+# -----------------------------
+# Feature Extraction
+# -----------------------------
+net = EnhancedEEGNet(output_dim=256).cuda()
+state_dict = torch.load('trained_enhanced_eegnet.pth')
+state_dict = {k: v for k, v in state_dict.items() if not k.startswith('fc')}
+net.load_state_dict(state_dict, strict=False)
+net.eval()
+
+def extract_features(model, X, batch_size=32):
+    model.eval()
+    features = []
+    with torch.no_grad():
+        for i in range(0, len(X), batch_size):
+            inputs = torch.from_numpy(X[i:i+batch_size]).cuda()
+            outputs = model(inputs)
+            features.append(outputs.cpu().numpy())
+    features = np.concatenate(features, axis=0)
+    return features
+
+train_features = extract_features(net, X_train)
+val_features = extract_features(net, X_val)
+test_features = extract_features(net, X_test)
+
+# Print feature shapes
+print(f"Train features shape: {train_features.shape}")  # (118, 256)
+print(f"Validation features shape: {val_features.shape}")  # (25, 256)
+print(f"Test features shape: {test_features.shape}")  # (26, 256)
+
+# Save features
+np.save('train_features.npy', train_features)
+np.save('val_features.npy', val_features)
+np.save('test_features.npy', test_features)

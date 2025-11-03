@@ -1,0 +1,35 @@
+import torch
+from transformers import BertModel, GPT2LMHeadModel, EncoderDecoderModel, BertTokenizer, GPT2Tokenizer
+
+# Load pre-trained models and tokenizers
+bert_model = BertModel.from_pretrained("bert-base-uncased")
+gpt2_model = GPT2LMHeadModel.from_pretrained("gpt2")
+
+# Load tokenizers
+bert_tokenizer = BertTokenizer.from_pretrained("bert-base-uncased")
+gpt2_tokenizer = GPT2Tokenizer.from_pretrained("gpt2")
+
+# Create the Encoder-Decoder Model
+model = EncoderDecoderModel.from_encoder_decoder_pretrained("bert-base-uncased", "gpt2")
+
+# Freeze BERT encoder (optional, if you don't want to fine-tune it)
+for param in bert_model.parameters():
+    param.requires_grad = False
+
+# Define input (e.g., EEG data) and output (text labels)
+# Example: Let's assume we have processed EEG features as embeddings (embedding size = 768)
+input_ids = torch.randint(0, 1000, (1, 20))  # Simulating a sequence input (e.g., EEG feature embeddings)
+
+# Encode using BERT (without fine-tuning)
+encoded_output = bert_model(input_ids)[0]  # Getting the embeddings from BERT
+
+# Generate a sentence using GPT-2 (decoder)
+decoder_input_ids = torch.ones((1, 1)).long()  # Start token for GPT-2 (e.g., <|startoftext|>)
+
+# Pass through GPT-2 decoder
+generated_ids = model.generate(input_ids=encoded_output, decoder_input_ids=decoder_input_ids, max_length=50)
+
+# Decode the generated IDs back into text
+generated_text = gpt2_tokenizer.decode(generated_ids[0], skip_special_tokens=True)
+
+print("Generated Text: ", generated_text)

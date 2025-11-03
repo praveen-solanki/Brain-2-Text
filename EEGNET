@@ -1,0 +1,116 @@
+import numpy as np
+import pickle
+from sklearn.model_selection import train_test_split
+import torch
+import torch.nn as nn
+import torch.nn.functional as F
+
+# -----------------------------
+# Load and Preprocess EEG Data
+# -----------------------------
+with open(R'C:\Users\praveen solanki\Desktop\DL\eeg2text\Complete\resampled_med_samples_10.pkl', 'rb') as f:
+    data = pickle.load(f)
+
+# Extract EEG and ensure consistent shape
+eeg_list = []
+for sample in data:
+    eeg = sample['eeg']
+    if eeg.shape == (101, 105):  # expected shape
+        eeg_list.append(eeg)
+    else:
+        print(f"Skipping sample with shape: {eeg.shape}")
+
+# Convert to array
+eeg_data = np.stack(eeg_list, axis=0)  # shape: (N, 101, 105)
+
+# Reshape for EEGNet: (N, 1, 101, 105)
+X = eeg_data.astype('float32').reshape(-1, 1, 101, 105)
+
+# Optional: Split into train/val/test (if needed for downstream tasks)
+X_train, X_temp = train_test_split(X, test_size=0.3, random_state=42)
+X_val, X_test = train_test_split(X_temp, test_size=0.5, random_state=42)
+
+# -----------------------------
+# Define EEGNet for Feature Extraction
+# -----------------------------
+class EEGNet(nn.Module):
+    def __init__(self):
+        super(EEGNet, self).__init__()
+        
+        # Layer 1
+        self.conv1 = nn.Conv2d(1, 16, (1, 64))
+        self.batchnorm1 = nn.BatchNorm2d(16, affine=False)
+
+        # Layer 2
+        self.padding1 = nn.ZeroPad2d((16, 17, 0, 1))
+        self.conv2 = nn.Conv2d(16, 4, (2, 32))
+        self.batchnorm2 = nn.BatchNorm2d(4, affine=False)
+        self.pooling2 = nn.MaxPool2d(2, 4)
+
+        # Layer 3
+        self.padding2 = nn.ZeroPad2d((2, 1, 4, 3))
+        self.conv3 = nn.Conv2d(4, 4, (8, 4))
+        self.batchnorm3 = nn.BatchNorm2d(4, affine=False)
+        self.pooling3 = nn.MaxPool2d((2, 4))
+
+    def forward(self, x):
+        # Layer 1
+        x = F.elu(self.conv1(x))
+        x = self.batchnorm1(x)
+        x = F.dropout(x, 0.25)
+
+        # Layer 2
+        x = self.padding1(x)
+        x = F.elu(self.conv2(x))
+        x = self.batchnorm2(x)
+        x = F.dropout(x, 0.25)
+        x = self.pooling2(x)
+
+        # Layer 3
+        x = self.padding2(x)
+        x = F.elu(self.conv3(x))
+        x = self.batchnorm3(x)
+        x = F.dropout(x, 0.25)
+        x = self.pooling3(x)
+
+        # Flatten features
+        x = x.view(x.size(0), -1)  # Shape: (batch_size, 4 * 12 * 2) = (batch_size, 96)
+        return x
+
+# Instantiate model
+net = EEGNet().cuda()
+
+# -----------------------------
+# Feature Extraction Function
+# -----------------------------
+def extract_features(model, X, batch_size=32):
+    model.eval()
+    features = []
+    
+    with torch.no_grad():
+        for i in range(0, len(X), batch_size):
+            inputs = torch.from_numpy(X[i:i+batch_size]).cuda()
+            outputs = model(inputs)
+            features.append(outputs.cpu().numpy())
+    
+    # Concatenate all features
+    features = np.concatenate(features, axis=0)
+    return features
+
+# -----------------------------
+# Extract Features
+# -----------------------------
+# Extract features for train, validation, and test sets
+train_features = extract_features(net, X_train)
+val_features = extract_features(net, X_val)
+test_features = extract_features(net, X_test)
+
+# Print feature shapes
+print(f"Train features shape: {train_features.shape}")
+print(f"Validation features shape: {val_features.shape}")
+print(f"Test features shape: {test_features.shape}")
+
+# Optional: Save features to a file
+np.save('train_features.npy', train_features)
+np.save('val_features.npy', val_features)
+np.save('test_features.npy', test_features)

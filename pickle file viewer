@@ -1,0 +1,75 @@
+# import pickle
+
+# # ---------- Configuration ----------
+# #pickle_file = 'DSLab/raw_eeg_data_1.pkl'
+# pickle_file = r'C:\Users\praveen solanki\Desktop\DL\eeg2text\DSLab\raw_eeg_data.pkl'
+
+# # ---------- Load Pickle Data ----------
+# try:
+#     with open(pickle_file, 'rb') as f:
+#         eeg_data = pickle.load(f)
+
+#     print(f"✅ Loaded {len(eeg_data)} word-EEG pairs from '{pickle_file}'\n")
+
+#     # ---------- Print All Entries ----------
+#     for i, item in enumerate(eeg_data):
+#         print(f"[{i}] Word: {item['word']}")
+#         print(f"     File: {item['file']}")
+#         print(f"     Sentence Index: {item['sentence_idx']}")
+#         print(f"     Word Index: {item['word_idx']}")
+#         print(f"     EEG Shape: {item['eeg'].shape}")
+#         print("     EEG (first 5 values of first channel):", item['eeg'][0][:5] if item['eeg'].ndim == 2 else 'N/A')
+#         print("-----------------------------------------------------")
+
+# except FileNotFoundError:
+#     print(f"❌ File '{pickle_file}' not found. Make sure the path is correct.")
+# except Exception as e:
+#     print(f"⚠️ Error loading or parsing file: {e}")
+
+
+
+
+import pickle
+from collections import defaultdict
+
+# ---------- Configuration ----------
+pickle_file = r'C:\Users\praveen solanki\Desktop\DL\eeg2text\DSLab\RAW_EEG_DATA_SINGLE_SENTENCE.pkl'
+
+# ---------- Load Pickle Data ----------
+try:
+    with open(pickle_file, 'rb') as f:
+        eeg_data = pickle.load(f)
+
+    print(f"✅ Loaded {len(eeg_data)} word-EEG pairs from '{pickle_file}'\n")
+
+    # ---------- Group by Sentence Index ----------
+    sentence_groups = defaultdict(list)
+    for item in eeg_data:
+        sentence_groups[item['sentence_idx']].append(item)
+
+    # ---------- Print Grouped Sentences ----------
+    for sentence_idx, items in sorted(sentence_groups.items()):
+        # Sort items by word_idx to ensure correct word order
+        items = sorted(items, key=lambda x: x['word_idx'])
+        
+        # Construct the sentence
+        sentence = ' '.join(item['word'] for item in items)
+        
+        print(f"[Sentence {sentence_idx}]")
+        print(f"Sentence: {sentence}")
+        print(f"Number of words: {len(items)}")
+        print("\nWord Details:")
+        
+        for i, item in enumerate(items):
+            print(f"  Word [{i}]: {item['word']}")
+            print(f"     File: {item['file']}")
+            print(f"     Word Index: {item['word_idx']}")
+            print(f"     EEG Shape: {item['eeg'].shape}")
+            print(f"     EEG (first 5 values of first channel): {item['eeg'][0][:5] if item['eeg'].ndim == 2 else 'N/A'}")
+        
+        print("-----------------------------------------------------")
+
+except FileNotFoundError:
+    print(f"❌ File '{pickle_file}' not found. Make sure the path is correct.")
+except Exception as e:
+    print(f"⚠️ Error loading or parsing file: {e}")

@@ -1,0 +1,63 @@
+import h5py
+import numpy as np
+import pickle
+
+# ---------- Configuration ----------
+file_path = r'C:\Users\praveen solanki\Desktop\DL\eeg2text\dataset\task1- NR\Matlab files\resultsYAC_NR.mat'
+
+# ---------- Load Raw EEG and Words ----------
+word_eeg_pairs = []
+
+with h5py.File(file_path, 'r') as file:
+    word_refs = file['sentenceData']['word']
+    total_sentences = word_refs.shape[0]
+
+    for sentence_idx in range(total_sentences):
+        try:
+            word_group_ref = word_refs[sentence_idx][0]
+            word_group = file[word_group_ref]
+
+            content_refs = word_group['content'][()]
+            rawEEG_refs = word_group['rawEEG'][()]
+
+            for i in range(len(content_refs)):
+                try:
+                    # Decode word
+                    word_ref = content_refs[i][0]
+                    word_bytes = file[word_ref][()]
+                    word_str = word_bytes.tobytes().decode('utf-16le')
+
+                    # Get raw EEG
+                    eeg_ref = rawEEG_refs[i][0]
+                    eeg_obj = file[eeg_ref]
+                    eeg_data_or_ref = eeg_obj[()]
+
+                    if isinstance(eeg_data_or_ref, np.ndarray) and eeg_data_or_ref.dtype.kind == 'O':
+                        sub_ref = eeg_data_or_ref[0]
+                        if isinstance(sub_ref, np.ndarray):
+                            sub_ref = sub_ref[0]
+                        eeg_data = file[sub_ref][()]
+                    else:
+                        eeg_data = eeg_data_or_ref
+
+                    eeg_data = np.squeeze(eeg_data)
+
+                    if isinstance(eeg_data, np.ndarray) and eeg_data.ndim == 2:
+                        word_eeg_pairs.append({'word': word_str, 'eeg': eeg_data})
+                        print(f"Sentence {sentence_idx + 1} || Word: {word_str} || EEG shape: {eeg_data.shape}")
+                    else:
+                        print(f"Skipping malformed EEG for word: {word_str} || Shape: {eeg_data.shape}")
+
+                except Exception as e:
+                    print(f"Error processing word index {i} in sentence {sentence_idx}: {e}")
+
+        except Exception as e:
+            print(f"Error processing sentence index {sentence_idx}: {e}")
+
+# ---------- Save to Pickle ----------
+with open('raw_eeg_data.pkl', 'wb') as f:
+    pickle.dump(word_eeg_pairs, f)
+
+print("\n✅ Raw EEG data saved as 'raw_eeg_data.pkl'")
+print(f"Total valid pairs: {len(word_eeg_pairs)}")
+print(word_eeg_pairs[:])  # Show first 5 for verification

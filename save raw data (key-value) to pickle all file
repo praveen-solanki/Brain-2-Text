@@ -1,0 +1,187 @@
+# import h5py
+# import numpy as np
+# import pickle
+# import os
+
+# # ---------- Configuration ----------
+# folder_path = r'C:\Users\praveen solanki\Desktop\DL\eeg2text\dataset\task1- NR\Matlab files'
+# output_pickle = 'DSLab/raw_eeg_data_ALL.pkl'
+
+# # ---------- Storage ----------
+# all_word_eeg_pairs = []
+
+# # ---------- Loop Through .mat Files ----------
+# for filename in os.listdir(folder_path):
+#     if filename.endswith('.mat'):
+#         file_path = os.path.join(folder_path, filename)
+#         print(f"\n📂 Processing file: {filename}")
+
+#         try:
+#             with h5py.File(file_path, 'r') as file:
+#                 word_refs = file['sentenceData']['word']
+#                 total_sentences = word_refs.shape[0]
+
+#                 for sentence_idx in range(total_sentences):
+#                     try:
+#                         word_group_ref = word_refs[sentence_idx][0]
+#                         word_group = file[word_group_ref]
+
+#                         content_refs = word_group['content'][()]
+#                         rawEEG_refs = word_group['rawEEG'][()]
+
+#                         for i in range(len(content_refs)):
+#                             try:
+#                                 # Decode word
+#                                 word_ref = content_refs[i][0]
+#                                 word_bytes = file[word_ref][()]
+#                                 word_str = word_bytes.tobytes().decode('utf-16le')
+
+#                                 # Get raw EEG
+#                                 eeg_ref = rawEEG_refs[i][0]
+#                                 eeg_obj = file[eeg_ref]
+#                                 eeg_data_or_ref = eeg_obj[()]
+
+#                                 if isinstance(eeg_data_or_ref, np.ndarray) and eeg_data_or_ref.dtype.kind == 'O':
+#                                     sub_ref = eeg_data_or_ref[0]
+#                                     if isinstance(sub_ref, np.ndarray):
+#                                         sub_ref = sub_ref[0]
+#                                     eeg_data = file[sub_ref][()]
+#                                 else:
+#                                     eeg_data = eeg_data_or_ref
+
+#                                 eeg_data = np.squeeze(eeg_data)
+
+#                                 if isinstance(eeg_data, np.ndarray) and eeg_data.ndim == 2:
+#                                     all_word_eeg_pairs.append({
+#                                         'word': word_str,
+#                                         'eeg': eeg_data,
+#                                         'file': filename,
+#                                         'sentence_idx': sentence_idx,
+#                                         'word_idx': i
+#                                     })
+#                                     print(f"  ✔ Word: {word_str} | EEG shape: {eeg_data.shape}")
+#                                 else:
+#                                     print(f"  ❌ Skipping malformed EEG for word: {word_str}")
+
+#                             except Exception as e:
+#                                 print(f"  ⚠️ Error at word index {i}, sentence {sentence_idx}: {e}")
+
+#                     except Exception as e:
+#                         print(f"⚠️ Error at sentence index {sentence_idx}: {e}")
+
+#         except Exception as e:
+#             print(f"❌ Failed to load {filename}: {e}")
+
+# # ---------- Save All Data to Pickle ----------
+# with open(output_pickle, 'wb') as f:
+#     pickle.dump(all_word_eeg_pairs, f)
+
+# print(f"\n✅ Saved {len(all_word_eeg_pairs)} word-EEG pairs to '{output_pickle}'")
+# print(all_word_eeg_pairs[:])  # Show first 5 for verification
+
+
+
+
+
+# import h5py
+# import numpy as np
+# import pickle
+# import os
+# import re
+
+# # ---------- Configuration ----------
+# folder_path = r'C:\Users\praveen solanki\Desktop\DL\eeg2text\dataset\task1- NR\Matlab files'
+# output_pickle = 'DSLab/raw_eeg_data_ALL.pkl'
+# start_sentence_idx = 0       # <- change this to set starting sentence index
+# max_sentences = 200 #None         # <- change this to a number like 10 to process 10 sentences; None means all
+
+# # ---------- Storage ----------
+# all_word_eeg_pairs = []
+# unique_words = set()
+# skipped_count = 0
+# total_processed = 0
+
+# # ---------- Loop Through .mat Files ----------
+# for filename in os.listdir(folder_path):
+#     if filename.endswith('.mat'):
+#         file_path = os.path.join(folder_path, filename)
+#         print(f"\n📂 Processing file: {filename}")
+
+#         # Extract user ID from filename (e.g., resultsYAC_NR.mat -> YAC)
+#         match = re.search(r'results([A-Z]+)_NR\.mat', filename)
+#         user_id = match.group(1) if match else 'UNKNOWN'
+
+#         try:
+#             with h5py.File(file_path, 'r') as file:
+#                 word_refs = file['sentenceData']['word']
+#                 total_sentences = word_refs.shape[0]
+
+#                 end_idx = total_sentences if max_sentences is None else min(start_sentence_idx + max_sentences, total_sentences)
+
+#                 for sentence_idx in range(start_sentence_idx, end_idx):
+#                     try:
+#                         word_group_ref = word_refs[sentence_idx][0]
+#                         word_group = file[word_group_ref]
+
+#                         content_refs = word_group['content'][()]
+#                         rawEEG_refs = word_group['rawEEG'][()]
+
+#                         for i in range(len(content_refs)):
+#                             total_processed += 1
+#                             try:
+#                                 # Decode word
+#                                 word_ref = content_refs[i][0]
+#                                 word_bytes = file[word_ref][()]
+#                                 word_str = word_bytes.tobytes().decode('utf-16le')
+
+#                                 # Get raw EEG
+#                                 eeg_ref = rawEEG_refs[i][0]
+#                                 eeg_obj = file[eeg_ref]
+#                                 eeg_data_or_ref = eeg_obj[()]
+
+#                                 if isinstance(eeg_data_or_ref, np.ndarray) and eeg_data_or_ref.dtype.kind == 'O':
+#                                     sub_ref = eeg_data_or_ref[0]
+#                                     if isinstance(sub_ref, np.ndarray):
+#                                         sub_ref = sub_ref[0]
+#                                     eeg_data = file[sub_ref][()]
+#                                 else:
+#                                     eeg_data = eeg_data_or_ref
+
+#                                 eeg_data = np.squeeze(eeg_data)
+
+#                                 if isinstance(eeg_data, np.ndarray) and eeg_data.ndim == 2:
+#                                     all_word_eeg_pairs.append({
+#                                         'word': word_str,
+#                                         'eeg': eeg_data,
+#                                         'user_id': user_id,
+#                                         'sentence_idx': sentence_idx,
+#                                         'word_idx': i
+#                                     })
+#                                     unique_words.add(word_str)
+#                                     print(f"  ✔ Word: {word_str} | EEG shape: {eeg_data.shape}")
+#                                 else:
+#                                     skipped_count += 1
+#                                     print(f"  ❌ Skipping malformed EEG for word: {word_str}")
+
+#                             except Exception as e:
+#                                 skipped_count += 1
+#                                 print(f"  ⚠️ Error at word index {i}, sentence {sentence_idx}: {e}")
+
+#                     except Exception as e:
+#                         print(f"⚠️ Error at sentence index {sentence_idx}: {e}")
+
+#         except Exception as e:
+#             print(f"❌ Failed to load {filename}: {e}")
+
+# # ---------- Save All Data to Pickle ----------
+# with open(output_pickle, 'wb') as f:
+#     pickle.dump(all_word_eeg_pairs, f)
+
+# # ---------- Summary ----------
+# print("\n📊 Summary:")
+# print(f"🧠 Sentence range: {start_sentence_idx} to {end_idx - 1}")
+# print(f"🔢 Total processed word-EEG pairs: {total_processed}")
+# print(f"✅ Successfully stored pairs: {len(all_word_eeg_pairs)}")
+# print(f"❌ Skipped due to errors or malformed EEG: {skipped_count}")
+# print(f"🔤 Unique words collected: {len(unique_words)}")
+# print(f"\n✅ Saved to '{output_pickle}'")
